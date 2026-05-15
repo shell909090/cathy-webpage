@@ -3,5 +3,6 @@ Allow: /
 
 Sitemap: https://cathyagent.shell909090.org/sitemap.xml
 
-# LLM navigation file
+# LLM-readable navigation
 # https://cathyagent.shell909090.org/llms.txt
+# https://cathyagent.shell909090.org/llms-full.txt

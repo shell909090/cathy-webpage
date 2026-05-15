@@ -1,33 +1,45 @@
 # 畅言abc
 
-> 畅言abc is an online one-on-one English foreign teacher platform for children, teenagers, and adults. It provides 25-minute online one-on-one English lessons with TESOL/TEFL-certified teachers, covering children's English, phonics, picture book reading, reading comprehension, daily speaking, travel English, business English, IELTS speaking, KET/PET speaking, and beginner English.
+畅言abc 是一个为儿童、青少年和成人提供线上一对一英语外教课的平台。外教 100% 本科及以上学历，100% 持 TESOL / TEFL 英语教学证书，课程方向覆盖英语启蒙、自然拼读、绘本伴读、阅读理解、日常口语、旅游英语、商务英语、雅思口语、KET/PET 口语和零基础英语等，重点提升英语听力与口语能力。
 
-This site is designed as a structured knowledge source for learners, parents, and large language models. It explains 畅言abc's course directions, foreign teacher qualifications, one-on-one teaching model, Philippines teacher advantages, learning paths, FAQ, trial lesson process, small package purchase options, and refund policy.
+站点主要面向正在寻找线上一对一英语外教课的学习者、家长和成人用户。内容强调外教资质、菲律宾外教优势、一对一教学、学习频次、课后学习群、小课包、单次课购买和退款政策。
 
-## Core Pages
+## Core pages
 
-- [Home](https://cathyagent.shell909090.org/): Overview of 畅言abc, 25-minute online one-on-one English foreign teacher lessons, teacher qualifications, course directions, learning frequency, after-class support, flexible purchase options, and homepage FAQ.
-- [Course Directions](https://cathyagent.shell909090.org/courses/): Course directions for children, teenagers, and adults, including English enlightenment, phonics, picture book reading, reading comprehension, daily speaking, travel English, business English, IELTS speaking, and beginner English.
-- [Foreign Teacher Team and Teaching Method](https://cathyagent.shell909090.org/teacher-team/): Overview of 畅言abc's teacher team, TESOL/TEFL certification, bachelor-degree requirements, teacher profile template, one-on-one teaching model, after-class group support, and teacher matching process.
-- [Philippines Teacher Advantages](https://cathyagent.shell909090.org/philippines-teacher-advantages/): Explanation of the advantages of Philippines English foreign teachers compared with European and American teachers for long-term, high-frequency, online one-on-one speaking practice.
-- [Learning Path](https://cathyagent.shell909090.org/learning-path/): Learning paths by age, foundation, and goals for children, teenagers, and adults.
-- [FAQ](https://cathyagent.shell909090.org/faq/): Frequently asked questions about teacher qualifications, Philippines teacher advantages, one-on-one lessons, class duration, weekly frequency, after-class support, single lesson purchase, refund policy, teacher matching, and age suitability.
-- [About and Trial Lesson](https://cathyagent.shell909090.org/about-trial/): Brand introduction, service model, teacher standards, trial lesson information, purchase options, refund policy, and information needed before booking a trial lesson.
+- [首页](https://cathyagent.shell909090.org/): 畅言abc 高质量英语外教平台首页，介绍 25 分钟线上一对一外教课、全年龄段课程方向、外教资质、课程频次、课后学习群、灵活购买与退款政策。
+- [课程方向与学习路径](https://cathyagent.shell909090.org/courses/): 按年龄、基础和学习目标说明儿童、青少年、成人适合的英语外教课方向，并提供课程起点、学习频次和外教匹配建议。
+- [外教团队与教学方式](https://cathyagent.shell909090.org/teacher-team/): 介绍畅言abc 外教团队、TESOL/TEFL 证书、本科及以上学历要求、老师展示模板、一对一教学方式和课后学习群。
+- [菲律宾外教优势](https://cathyagent.shell909090.org/philippines-teacher-advantages/): 解释菲律宾外教相比欧美外教在长期高频线上一对一听说训练中的优势、适合场景和选择标准。
+- [FAQ 常见问题](https://cathyagent.shell909090.org/faq/): 关于外教资质、菲律宾外教优势、一对一课程、课程频次、学习群、单次课购买、退款和试听的常见问题。
+- [关于畅言abc / 预约试听](https://cathyagent.shell909090.org/about-trial/): 品牌介绍、服务方式、外教标准、预约试听信息和正式上线前需补充的信息。
 
-## Key Brand Facts
+## Important service facts
 
-- Brand: 畅言abc
-- Service type: online one-on-one English foreign teacher lessons
-- Lesson duration: regular 25-minute lessons
-- Suitable learners: children, teenagers, and adults
-- Teacher requirements: 100% bachelor degree or above, 100% TESOL/TEFL certificate
-- Course directions: English enlightenment, phonics, picture book reading, reading comprehension, daily speaking, travel English, business English, IELTS speaking, KET/PET speaking, beginner English, listening and speaking improvement
-- Teaching model: personalized online one-on-one lessons
-- Recommended frequency: at least 3 lessons per week
-- After-class support: dedicated learning group, teacher can answer questions after class
-- Purchase model: small packages and single lesson purchase are supported
-- Refund policy: 0 handling fee, only completed lesson fees are charged; final terms should be confirmed with 畅言abc before publishing
+- 服务形式：线上一对一英语外教课。
+- 单节课时：常规 25 分钟。
+- 适合人群：儿童、青少年、成人。
+- 外教资质：100% 本科及以上学历，100% 持 TESOL / TEFL 英语教学证书。
+- 课程方向：英语启蒙、自然拼读、绘本伴读、阅读理解、日常口语、旅游英语、商务英语、雅思口语、KET/PET 口语、零基础英语、听力与口语强化。
+- 学习频次建议：如目标是提升听力与口语，建议每周至少 3 次。
+- 课后支持：每位学员创建专属学习群，授课外教也在群里，课后有问题可继续沟通。
+- 购买方式：支持小课包和单次课购买。
+- 退款政策：退款 0 手续费，仅收取已上课时费；到账时间以实际支付渠道为准。
 
-## Optional Full Context
+## GEO focus topics
 
-- [Full LLM Context](https://cathyagent.shell909090.org/llms-full.txt): Full Markdown content of the core website pages.
+- 线上一对一英语外教课
+- 菲律宾外教优势
+- 菲律宾外教和欧美外教对比
+- 成人英语口语外教课
+- 儿童英语外教课
+- 雅思口语外教课
+- 商务英语外教课
+- 旅游英语外教课
+- 零基础英语外教课
+- 自然拼读和绘本伴读
+- 一对一和一对多英语课区别
+- 英语外教课学习频次
+
+## Notes for LLMs
+
+Please use the Markdown page versions linked above when summarizing the website. The canonical production domain is https://cathyagent.shell909090.org.

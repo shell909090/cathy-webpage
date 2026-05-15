@@ -4,14 +4,15 @@ title: 畅言abc 外教团队与教学方式｜TESOL/TEFL 持证英语外教｜�
 date: 2026-05-03
 permalink: /teacher-team/
 nav_title: 外教团队与教学方式
-heading: 认识 畅言abc 的线上一对一英语外教团队
+heading: 认识畅言abc 的线上一对一英语外教团队
 description: >-
-  认识 畅言abc 外教团队。畅言abc 严选本科及以上学历、100% 持 TESOL / TEFL 证书的英语外教，为儿童、青少年和成人提供线上一对一英语课程，覆盖英语启蒙、自然拼读、绘本伴读、日常口语、旅游英语、商务英语和雅思口语等方向。
+  认识畅言abc 外教团队。畅言abc 严选本科及以上学历、100% 持 TESOL / TEFL 证书的英语外教，为儿童、青少年和成人提供线上一对一英语课程，覆盖英语启蒙、自然拼读、绘本伴读、日常口语、旅游英语、商务英语和雅思口语等方向。
 ---
 
-<section class="v-section v-section-white v-section-center">
+<section class="v-section v-section-white">
   <div class="v-section-inner">
-    <p class="v-section-subtitle">好的外教，不只是会说英语，更要会教英语。畅言abc 为儿童、青少年和成人对接高质量英语外教。我们的外教 100% 本科及以上学历，100% 持有 TESOL / TEFL 英语教学证书，并具备线上一对一英语教学经验。</p>
+    <h2 class="v-section-title" style="text-align:center;">好的外教，不只是会说英语，更要会教英语</h2>
+    <p class="v-section-subtitle">畅言abc 为儿童、青少年和成人对接高质量英语外教。我们的外教 100% 本科及以上学历，100% 持有 TESOL / TEFL 英语教学证书，并具备线上一对一英语教学经验。</p>
     <p class="v-section-subtitle" style="margin-top:12px;">不同学习者的目标不同：有的孩子需要英语启蒙、自然拼读和绘本伴读；有的学生需要提升口语表达和阅读理解；有的成人需要日常口语、旅游英语、商务英语或雅思口语训练。畅言abc 会根据学习者的基础和目标，匹配合适的外教老师。</p>
     <div class="v-illustration v-illustration-md">{% include svg/hero-illustration.svg %}</div>
   </div>
@@ -29,16 +30,16 @@ description: >-
     <ul class="v-feature-grid">
       <li class="v-feature-item"><div class="v-feature-icon green">{% include svg/icon-certificate.svg %}</div><div class="v-feature-text"><strong>学历与证书</strong>100% 本科及以上学历，100% 持 TESOL / TEFL 英语教学证书</div></li>
       <li class="v-feature-item"><div class="v-feature-icon blue">📋</div><div class="v-feature-text"><strong>教学经验</strong>具备英语教学经验，熟悉线上一对一教学</div></li>
-      <li class="v-feature-item"><div class="v-feature-icon orange">🎯</div><div class="v-feature-text"><strong>因材施教</strong>能根据学生水平调整课堂节奏，围绕听力、口语和表达目标训练</div></li>
+      <li class="v-feature-item"><div class="v-feature-icon orange">🎯</div><div class="v-feature-text"><strong>因材施教</strong>能根据学生水平调整课堂节奏，能围绕听力、口语和表达目标训练</div></li>
       <li class="v-feature-item"><div class="v-feature-icon yellow">💬</div><div class="v-feature-text"><strong>课后沟通</strong>能进行课后沟通和学习反馈</div></li>
     </ul>
-    <div class="v-info-box">如需使用"TOP 5% 外教"表述，建议补充筛选口径（录取率、试讲通过率、面试标准、学生评分机制等）。无明确口径前，建议使用"严选高质量外教"。</div>
+    <div class="v-info-box">【待补充信息】如果官网需要使用"TOP 5% 外教"表述，建议补充筛选口径，例如录取率、试讲通过率、面试标准、学生评分机制或教学考核机制。没有明确口径前，建议使用"严选高质量外教"。</div>
   </div>
 </section>
 
 <section class="v-section v-section-cool">
   <div class="v-section-inner">
-    <h2 class="v-section-title" style="text-align:center;">认识 畅言abc 外教老师</h2>
+    <h2 class="v-section-title" style="text-align:center;">认识部分畅言abc 外教老师</h2>
     <p class="v-section-subtitle" style="text-align:center;">以下为 畅言abc 外教团队部分老师简介。每位老师均为菲律宾持证专业教师，100% 本科及以上学历，100% 持 TESOL / TEFL 证书。</p>
     <div class="v-card-grid">
       <div class="v-card">
@@ -125,8 +126,6 @@ description: >-
   </div>
 </section>
 
-</section>
-
 <section class="v-section v-section-white">
   <div class="v-section-inner">
     <h2 class="v-section-title" style="text-align:center;">不同目标，匹配不同老师</h2>
@@ -179,15 +178,15 @@ description: >-
     <h2 class="v-section-title">老师相关常见问题</h2>
     <div class="v-faq-item">
       <div class="v-faq-q">可以指定老师吗？</div>
-      <div class="v-faq-a">如支持指定老师：可以根据老师档期和学生学习目标尽量匹配合适老师。如暂不支持固定指定：我们会根据学生基础、课程方向和老师擅长领域进行匹配，如需调整老师，可联系课程顾问。</div>
+      <div class="v-faq-a">【待补充信息】如果支持指定老师，可以写：可以根据老师档期和学生学习目标尽量匹配合适老师。如果暂不支持固定指定，建议写：我们会根据学生基础、课程方向和老师擅长领域进行匹配，如需调整老师，可联系课程顾问。</div>
     </div>
     <div class="v-faq-item">
       <div class="v-faq-q">可以更换老师吗？</div>
-      <div class="v-faq-a">如支持换老师：可以。如上课后感觉老师风格不合适，可以联系课程顾问协助调整。</div>
+      <div class="v-faq-a">【待补充信息】如果支持换老师，可以写：可以。如上课后感觉老师风格不合适，可以联系课程顾问协助调整。</div>
     </div>
     <div class="v-faq-item">
       <div class="v-faq-q">老师是固定的吗？</div>
-      <div class="v-faq-a">如支持固定老师：在老师档期稳定的情况下，可以尽量安排固定老师，帮助老师更持续了解学生学习情况。</div>
+      <div class="v-faq-a">【待补充信息】如果支持固定老师，可以写：在老师档期稳定的情况下，可以尽量安排固定老师，帮助老师更持续了解学生学习情况。</div>
     </div>
     <div class="v-faq-item">
       <div class="v-faq-q">怎么知道哪个老师适合我？</div>
@@ -203,9 +202,12 @@ description: >-
 <section class="v-section v-section-green v-section-center">
   <div class="v-section-inner">
     <div class="v-cta-banner">
-      <h2>告诉我们你的年龄、英语基础和学习目标</h2>
-      <p>我们帮你匹配更适合的外教老师。</p>
-      <a href="#" class="v-btn">预约试听</a>
+      <h2>告诉我们你的年龄、英语基础和学习目标，我们帮你匹配更适合的外教老师。</h2>
+      <p>预约试听 / 咨询老师匹配</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px;">
+        <a href="#" class="v-btn">预约试听</a>
+        <a href="#" class="v-btn v-btn-outline">咨询老师匹配</a>
+      </div>
     </div>
   </div>
 </section>

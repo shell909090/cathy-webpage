@@ -1,10 +1,10 @@
 ---
 layout: post
-title: 关于 畅言abc｜线上一对一英语外教课｜儿童与成人均适合
+title: 关于畅言abc｜线上一对一英语外教课｜儿童与成人均适合
 date: 2026-05-06
 permalink: /about-trial/
 nav_title: 关于畅言abc-预约试听
-heading: 关于 畅言abc
+heading: 关于畅言abc
 description: >-
   畅言abc 为儿童、青少年和成人提供线上一对一英语外教课，严选本科及以上学历、100% 持 TESOL / TEFL 证书外教，支持小课包、单次课购买、课后学习群沟通和 0 手续费退款。
 ---
@@ -37,7 +37,7 @@ description: >-
       <li>熟悉线上一对一教学</li>
       <li>能根据学习者基础和目标调整课堂内容</li>
     </ul>
-    <div class="v-info-box" style="margin-top:20px;">客户可补充公司主体、老师筛选流程、证书展示方式和老师授权说明。</div>
+    <div class="v-info-box" style="margin-top:20px;">【待补充信息】客户可补充公司主体、老师筛选流程、证书展示方式和老师授权说明。</div>
   </div>
 </section>
 
