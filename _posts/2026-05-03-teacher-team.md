@@ -36,28 +36,95 @@ description: >-
   </div>
 </section>
 
-<section class="v-section v-section-cool v-section-center">
+<section class="v-section v-section-cool">
   <div class="v-section-inner">
-    <h2 class="v-section-title">认识部分 畅言abc 外教老师</h2>
-    <p class="v-section-subtitle">正式上线前，请客户提供 10 位以内老师的真实照片、英文名、学历背景、证书信息、教学年限、擅长方向和老师授权。每位老师统一使用以下字段，方便用户阅读，也方便 AI 抓取和理解。</p>
+    <h2 class="v-section-title" style="text-align:center;">认识 畅言abc 外教老师</h2>
+    <p class="v-section-subtitle" style="text-align:center;">以下为 畅言abc 外教团队部分老师简介。每位老师均为菲律宾持证专业教师，100% 本科及以上学历，100% 持 TESOL / TEFL 证书。</p>
     <div class="v-card-grid">
-      {% for i in (1..10) %}
       <div class="v-card">
-        <div class="v-teacher-photo" style="margin:0 auto 12px;width:80px;height:80px;border-radius:50%;overflow:hidden;"><img src="{{ site.baseurl }}/assets/teachers/teacher-{{ i }}.jpg" alt="Teacher {{ i }}" style="width:100%;height:100%;object-fit:cover;"></div>
-        <h3 style="text-align:center;">Teacher {{ i }}【待补充信息】</h3>
-        <p style="font-size:0.85rem;color:#718096;">
-          <strong>学历背景：</strong>本科及以上学历【待补充具体学校或专业】<br>
-          <strong>教学证书：</strong>TESOL / TEFL【待补充具体证书】<br>
-          <strong>教学年限：</strong>【待补充信息】<br>
-          <strong>擅长课程：</strong>【待补充信息】<br>
-          <strong>适合学生：</strong>【待补充信息】<br>
-          <strong>教学风格：</strong>【待补充信息】
-        </p>
-        <p style="font-size:0.82rem;color:#A0AEC0;">【待补充信息】建议写 80–150 字，说明老师的教学经验、擅长方向和课堂风格。避免空泛形容词，多写具体教学方式。</p>
+        <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-farah.jpg" alt="Teacher Farah" style="width:100%;height:100%;object-fit:cover;"></div>
+        <h3 style="text-align:center;">Teacher Farah</h3>
+        <p class="v-teacher-meta"><strong>学历背景：</strong>英语教育专业学士（优等荣誉毕业）</p>
+        <p class="v-teacher-meta"><strong>教学证书：</strong>TEFL（优秀等级）/ PRC 专业教师执业证书</p>
+        <p class="v-teacher-meta"><strong>擅长方向：</strong>青少年英语 / 成人英语口语提升</p>
+        <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Farah 老师是菲律宾官方持证专业教师，持有 PRC 专业教师执业证书，同时拥有 TEFL 国际英语教师资格认证（优秀等级），本科主修英语教育专业并以优等荣誉毕业，教学理论扎实、执教资质齐全。她拥有多年一线英语教学、班级管理与学术协调经验，以及多年在线一对一授课经验，精准把握学员学习特点，擅长打造趣味互动、包容支持的课堂氛围，用科学方法引导学员自信开口、稳步提升英语综合能力。</p>
       </div>
-      {% endfor %}
+      <div class="v-card">
+        <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-pat.jpg" alt="Teacher Pat" style="width:100%;height:100%;object-fit:cover;"></div>
+        <h3 style="text-align:center;">Teacher Pat</h3>
+        <p class="v-teacher-meta"><strong>学历背景：</strong>10 年+ 英语在线教学经验</p>
+        <p class="v-teacher-meta"><strong>教学证书：</strong>TESOL 国际英语教学认证</p>
+        <p class="v-teacher-meta"><strong>擅长方向：</strong>全年龄段英语 / 综合口语提升</p>
+        <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Pat 老师是一名拥有 10 年+ 英语在线教学经验的资深外教，持有 TESOL 国际英语教学认证，先后在多家知名英语教学机构任职，具备扎实的线下授课与长期线上教学经验，教学功底深厚、方法成熟。课堂风格专业且趣味十足，善于激发学员学习兴趣。</p>
+      </div>
+      <div class="v-card">
+        <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-sherry.jpg" alt="Teacher Sherry" style="width:100%;height:100%;object-fit:cover;"></div>
+        <h3 style="text-align:center;">Teacher Sherry</h3>
+        <p class="v-teacher-meta"><strong>学历背景：</strong>中学教育（英语主修）学士学位</p>
+        <p class="v-teacher-meta"><strong>教学证书：</strong>TEFL 国际英语教学证书 / PRC 执业教师资质</p>
+        <p class="v-teacher-meta"><strong>擅长方向：</strong>少儿英语启蒙 / 青少年英语</p>
+        <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Sherry 老师是来自菲律宾的官方持证专业英语教师，拥有中学教育（英语主修）学士学位，英语专业毕业的她同时持有菲律宾国家颁发（PRC）执业教师资质，以及 TEFL 国际英语教学认证，教学资质齐全、专业功底扎实。她拥有多年线上英语教学经验，授课学员覆盖全年龄段、全水平学习者，课堂趣味十足、轻松易懂、适配性强。</p>
+      </div>
+      <div class="v-card">
+        <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-ram.jpg" alt="Teacher Ram" style="width:100%;height:100%;object-fit:cover;"></div>
+        <h3 style="text-align:center;">Teacher Ram</h3>
+        <p class="v-teacher-meta"><strong>学历背景：</strong>传播学文学士学位</p>
+        <p class="v-teacher-meta"><strong>教学证书：</strong>TEFL 国际英语教学证书</p>
+        <p class="v-teacher-meta"><strong>擅长方向：</strong>日常口语 / 成人英语</p>
+        <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Ram 老师是来自菲律宾的专业外教，持有 TEFL 国际英语教学证书，拥有传播学文学士学位，语言专业功底扎实。善于引导学生自信开口，课堂氛围轻松自然，适合零基础及初级水平学员。</p>
+      </div>
+      <div class="v-card">
+        <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-cedeline.jpg" alt="Teacher Cedeline" style="width:100%;height:100%;object-fit:cover;"></div>
+        <h3 style="text-align:center;">Teacher Cedeline</h3>
+        <p class="v-teacher-meta"><strong>学历背景：</strong>菲律宾理工大学（PUP）中等教育英语专业学士</p>
+        <p class="v-teacher-meta"><strong>教学证书：</strong>TESOL / PRC 执业教师资质（LET 通过）</p>
+        <p class="v-teacher-meta"><strong>擅长方向：</strong>青少年英语 / 成人英语口语提升</p>
+        <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Cedeline 老师是来自菲律宾的官方持证专业英语教师，拥有菲律宾顶尖公立院校——菲律宾理工大学（Polytechnic University of the Philippines）中等教育英语专业学士学位，以优异成绩通过菲律宾教师资格证考试（LET），获菲律宾专业管理委员会（PRC）颁发的执业教师资质，资质齐全、科班出身。她拥有丰富的线上加线下全场景教学经验，覆盖 3-18 岁少儿、青少年及成人全年龄段，因材施教能力突出。</p>
+      </div>
+      <div class="v-card">
+        <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-mary.jpg" alt="Teacher Mary" style="width:100%;height:100%;object-fit:cover;"></div>
+        <h3 style="text-align:center;">Teacher Mary</h3>
+        <p class="v-teacher-meta"><strong>学历背景：</strong>中学教育（主修英语）学士学位</p>
+        <p class="v-teacher-meta"><strong>教学证书：</strong>TESOL / TEFL 英语教学证书</p>
+        <p class="v-teacher-meta"><strong>擅长方向：</strong>全年龄段英语 / 一对一在线口语</p>
+        <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Mary 老师拥有中学教育（主修英语）学士学位，英语专业出身的她始终怀揣对英语教学的热忱，深耕线上英语教学领域多年，具备丰富的全年龄段、跨背景学员教学经验，以及丰富的一对一在线英语口语教学经验。教学耐心细致，善于发现学生薄弱点并针对性提升。</p>
+      </div>
+      <div class="v-card">
+        <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-ar.jpg" alt="Teacher A.R" style="width:100%;height:100%;object-fit:cover;"></div>
+        <h3 style="text-align:center;">Teacher A.R</h3>
+        <p class="v-teacher-meta"><strong>学历背景：</strong>体育教育本科专业</p>
+        <p class="v-teacher-meta"><strong>教学证书：</strong>TEFL + TESOL 双国际英语教学认证 / LPT 持证专业教师</p>
+        <p class="v-teacher-meta"><strong>擅长方向：</strong>全年龄段英语 / 跨文化英语教学</p>
+        <p style="font-size:0.85rem;color:#718096;margin-top:8px;">A.R 老师是来自菲律宾的官方持证专业教师（LPT），毕业于体育教育本科专业，同时持有 TEFL+TESOL 双国际英语教学认证，教学资质完备、专业功底扎实。教学足迹遍布菲律宾、泰国两国，积累了全年龄段英语教学经验，深谙不同年龄段学员的学习特点，能因材施教为每位学员匹配合适的教学方法。</p>
+      </div>
+      <div class="v-card">
+        <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-kayla.jpg" alt="Teacher Kayla" style="width:100%;height:100%;object-fit:cover;"></div>
+        <h3 style="text-align:center;">Teacher Kayla</h3>
+        <p class="v-teacher-meta"><strong>学历背景：</strong>英语教育专业</p>
+        <p class="v-teacher-meta"><strong>教学证书：</strong>TEFL / TESOL 英语教学证书</p>
+        <p class="v-teacher-meta"><strong>擅长方向：</strong>少儿英语 / 成人专属教学方案</p>
+        <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Kayla 老师毕业于英语教育专业，她深谙科学教学逻辑，能够根据学员的水平和学习需求，定制清晰、高效的专属教学方案。专注于帮助学员自信开口、稳步提升英语能力，是一位非常耐心、用心负责的优秀外教。</p>
+      </div>
+      <div class="v-card">
+        <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-may.jpg" alt="Teacher May" style="width:100%;height:100%;object-fit:cover;"></div>
+        <h3 style="text-align:center;">Teacher May</h3>
+        <p class="v-teacher-meta"><strong>学历背景：</strong>文学学士学位</p>
+        <p class="v-teacher-meta"><strong>教学证书：</strong>TEFL 国际英语教学证书</p>
+        <p class="v-teacher-meta"><strong>擅长方向：</strong>儿童英语 / 成人语法与口语</p>
+        <p style="font-size:0.85rem;color:#718096;margin-top:8px;">May 老师是来自菲律宾的专业英语外教，持有 TEFL 国际英语教学证书，拥有文学学士学位，英语功底扎实，教学资质完备。她拥有丰富的儿童与成人英语教学经验，长期在教会开展英语教学，专注帮助不同年龄段学员系统性提升语法、发音、词汇与口语表达能力，适合各阶段学员长期学习。</p>
+      </div>
+      <div class="v-card">
+        <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-anna.jpg" alt="Teacher Anna" style="width:100%;height:100%;object-fit:cover;"></div>
+        <h3 style="text-align:center;">Teacher Anna</h3>
+        <p class="v-teacher-meta"><strong>学历背景：</strong>5 年+ 线上线下全职英语教学经验</p>
+        <p class="v-teacher-meta"><strong>教学证书：</strong>TEFL 国际英语教学证书</p>
+        <p class="v-teacher-meta"><strong>擅长方向：</strong>通用英语 / 雅思备考 / 旅游英语</p>
+        <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Anna 老师是来自菲律宾的资深 ESL 外教，持有 TEFL 国际英语教学证书，拥有 5 年+ 线上线下全职英语教学经验，教学功底扎实、授课经验丰富。她精通通用英语、雅思备考、旅游英语三大核心课程，凭借海外服务行业实战经历，能为学员提供更贴近真实场景的英语训练。</p>
+      </div>
     </div>
   </div>
+</section>
+
 </section>
 
 <section class="v-section v-section-white">
