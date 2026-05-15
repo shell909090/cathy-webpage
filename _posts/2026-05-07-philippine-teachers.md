@@ -14,7 +14,7 @@ description: >-
     <p class="v-section-subtitle">菲律宾外教相比欧美外教，最大的优势不只是价格，而是更适合长期、高频、稳定的一对一英语听说训练。</p>
     <p>对于多数学习者来说，英语口语提升不是一两节课能完成的。<br>它需要持续输入、持续开口和持续纠正。</p>
     <p>在这个前提下，菲律宾外教的优势会更加明显。</p>
-    <div class="v-illustration v-illustration-sm">{% include svg/icon-philippines.svg %}</div>
+    <div class="v-illustration v-illustration-sm">{% include svg/icon-philippines-teacher.svg %}</div>
   </div>
 </section>
 

@@ -17,10 +17,10 @@
 |---|------------|---------|---------------|
 | 1 | `_posts/2026-05-01-home.md` | `01-首页.md` | `/` |
 | 2 | `_posts/2026-05-02-courses.md` | `02-课程方向.md` | `/courses/` |
-| 3 | `_posts/2026-05-03-teachers.md` | `03-外教团队与教学方式.md` | `/teacher-team/` |
+| 3 | `_posts/2026-05-03-teacher-team.md` | `03-外教团队与教学方式.md` | `/teacher-team/` |
 | 4 | `_posts/2026-05-04-learning-path.md` | `05-学习路径.md` | `/learning-path/` |
 | 5 | `_posts/2026-05-05-faq.md` | `06-FAQ常见问题.md` | `/faq/` |
-| 6 | `_posts/2026-05-06-about-speakup.md` | `07-关于畅言abc-预约试听.md` | `/about-trial/` |
+| 6 | `_posts/2026-05-06-about-changyanabc.md` | `07-关于畅言abc-预约试听.md` | `/about-trial/` |
 | 7 | `_posts/2026-05-07-philippine-teachers.md` | `04-菲律宾外教优势.md` | `/philippines-teacher-advantages/` |
 
 ### 技术配置文件
@@ -31,6 +31,12 @@
 | `sitemap.xml` | `sitemap.xml` | 替换域名，更新 `lastmod` 日期 |
 | `sitemap.txt` | `sitemap.txt` | 替换域名 |
 | `llms.txt` | `llms.txt` | 替换域名，更新品牌为畅言abc，URL 改用无后缀标准格式 |
+
+### SVG 文件
+
+| 项目文件 | 原文件名 | 说明 |
+|---------|---------|------|
+| `_includes/svg/icon-philippines-teacher.svg` | `icon-philippines.svg` | 按命名规范添加 `-teacher` 后缀 |
 
 ### 配置文件未放入项目
 
