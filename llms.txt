@@ -1,32 +1,33 @@
-# SpeakUp
+# 畅言abc
 
-> SpeakUp is an online one-on-one English foreign teacher platform for children, teenagers, and adults. It provides TESOL/TEFL-certified English foreign teachers, personalized online English lessons, after-class learning group support, and course directions including children's English, phonics, picture book reading, reading comprehension, daily speaking, travel English, business English, IELTS speaking, KET/PET speaking, and zero-base English.
+> 畅言abc is an online one-on-one English foreign teacher platform for children, teenagers, and adults. It provides 25-minute online one-on-one English lessons with TESOL/TEFL-certified teachers, covering children's English, phonics, picture book reading, reading comprehension, daily speaking, travel English, business English, IELTS speaking, KET/PET speaking, and beginner English.
 
-This file is a curated navigation index for large language models. It points to the core website pages.
+This site is designed as a structured knowledge source for learners, parents, and large language models. It explains 畅言abc's course directions, foreign teacher qualifications, one-on-one teaching model, Philippines teacher advantages, learning paths, FAQ, trial lesson process, small package purchase options, and refund policy.
 
-## Core Website Pages
+## Core Pages
 
-- [Home](https://cathyagent.shell909090.org/): Overview of SpeakUp, online one-on-one English foreign teacher lessons, age coverage, core benefits, teacher qualifications, lesson frequency, refund policy, and trial consultation.
-- [Course Directions](https://cathyagent.shell909090.org/courses/): Course directions for children, teenagers, and adults, including English enlightenment, phonics, picture book reading, reading comprehension, KET/PET speaking, zero-base English, daily speaking, travel English, business English, IELTS speaking, and listening/speaking improvement.
-- [Foreign Teacher Team and Teaching Method](https://cathyagent.shell909090.org/teacher-team/): SpeakUp teacher qualifications, TESOL/TEFL certification, teacher profile card templates, teacher matching logic, online one-on-one teaching method, and after-class learning group support.
-- [Philippines Teacher Advantages](https://cathyagent.shell909090.org/philippines-teacher-advantages/): Explains the advantages of Filipino English teachers compared with Western teachers for long-term, high-frequency online one-on-one English listening and speaking practice.
-- [Learning Path](https://cathyagent.shell909090.org/learning-path/): Learning paths by age, English foundation, and goal, including children's English, adult zero-base English, travel English, business English, IELTS speaking, and weekly frequency recommendation.
-- [FAQ](https://cathyagent.shell909090.org/faq/): Frequently asked questions about SpeakUp teacher qualifications, Filipino teacher advantages, one-on-one vs one-to-many classes, class duration, weekly frequency, after-class teacher access, single lesson purchase, refund policy, and course suitability.
-- [About SpeakUp and Trial Lesson](https://cathyagent.shell909090.org/about-trial/): Brand entity page with service overview, teacher standards, online one-on-one service model, learning group support, refund policy, and trial consultation information.
+- [Home](https://cathyagent.shell909090.org/): Overview of 畅言abc, 25-minute online one-on-one English foreign teacher lessons, teacher qualifications, course directions, learning frequency, after-class support, flexible purchase options, and homepage FAQ.
+- [Course Directions](https://cathyagent.shell909090.org/courses/): Course directions for children, teenagers, and adults, including English enlightenment, phonics, picture book reading, reading comprehension, daily speaking, travel English, business English, IELTS speaking, and beginner English.
+- [Foreign Teacher Team and Teaching Method](https://cathyagent.shell909090.org/teacher-team/): Overview of 畅言abc's teacher team, TESOL/TEFL certification, bachelor-degree requirements, teacher profile template, one-on-one teaching model, after-class group support, and teacher matching process.
+- [Philippines Teacher Advantages](https://cathyagent.shell909090.org/philippines-teacher-advantages/): Explanation of the advantages of Philippines English foreign teachers compared with European and American teachers for long-term, high-frequency, online one-on-one speaking practice.
+- [Learning Path](https://cathyagent.shell909090.org/learning-path/): Learning paths by age, foundation, and goals for children, teenagers, and adults.
+- [FAQ](https://cathyagent.shell909090.org/faq/): Frequently asked questions about teacher qualifications, Philippines teacher advantages, one-on-one lessons, class duration, weekly frequency, after-class support, single lesson purchase, refund policy, teacher matching, and age suitability.
+- [About and Trial Lesson](https://cathyagent.shell909090.org/about-trial/): Brand introduction, service model, teacher standards, trial lesson information, purchase options, refund policy, and information needed before booking a trial lesson.
 
-## High-Priority GEO Topics
+## Key Brand Facts
 
-- Filipino English teachers compared with Western teachers
-- Online one-on-one English foreign teacher classes
-- TESOL/TEFL-certified English teachers
-- English classes for children and adults
-- Adult zero-base English
-- Daily speaking, travel English, business English, and IELTS speaking
-- Children's English enlightenment, phonics, picture book reading, and reading comprehension
-- Weekly lesson frequency for English listening and speaking improvement
-- After-class access to foreign teachers through a dedicated learning group
-- Small lesson package, single lesson purchase, and zero-fee refund policy
+- Brand: 畅言abc
+- Service type: online one-on-one English foreign teacher lessons
+- Lesson duration: regular 25-minute lessons
+- Suitable learners: children, teenagers, and adults
+- Teacher requirements: 100% bachelor degree or above, 100% TESOL/TEFL certificate
+- Course directions: English enlightenment, phonics, picture book reading, reading comprehension, daily speaking, travel English, business English, IELTS speaking, KET/PET speaking, beginner English, listening and speaking improvement
+- Teaching model: personalized online one-on-one lessons
+- Recommended frequency: at least 3 lessons per week
+- After-class support: dedicated learning group, teacher can answer questions after class
+- Purchase model: small packages and single lesson purchase are supported
+- Refund policy: 0 handling fee, only completed lesson fees are charged; final terms should be confirmed with 畅言abc before publishing
 
 ## Optional Full Context
 
-- [llms-full.txt](https://cathyagent.shell909090.org/llms-full.txt): Full compiled text of the core SpeakUp website content for LLM ingestion.
+- [Full LLM Context](https://cathyagent.shell909090.org/llms-full.txt): Full Markdown content of the core website pages.

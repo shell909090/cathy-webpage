@@ -7,6 +7,7 @@
 ## 上游来源
 
 - 内容源: `~/GEO/畅言abc官网 v1/`
+- 技术配置源: `~/GEO/畅言abc官网-配置 v1/`
 
 ## 文件对应关系
 
@@ -27,9 +28,9 @@
 | 项目文件 | 上游来源 | 说明 |
 |---------|---------|------|
 | `robots.txt` | `robot.txt` / `robots.txt`（内容相同） | 替换域名 `www.your-domain.com` → `cathyagent.shell909090.org` |
-| `sitemap.xml` | `sitemap.xml` | 替换域名 |
+| `sitemap.xml` | `sitemap.xml` | 替换域名，更新 `lastmod` 日期 |
 | `sitemap.txt` | `sitemap.txt` | 替换域名 |
-| `llms.txt` | `llms.txt` | 替换域名，移除 `.md` 链接后缀 |
+| `llms.txt` | `llms.txt` | 替换域名，更新品牌为畅言abc，URL 改用无后缀标准格式 |
 
 ### 配置文件未放入项目
 
@@ -50,4 +51,4 @@
 1. `_config.yml` 中 `baseurl` 在服务器调试时临时设为 `/blog`，提交前应恢复为 `""`。
 2. 上游文件中 `【待补充信息】` 占位符已保留在 _posts 内容中。
 3. 上游 SEO Title / Meta Description 已提取为 Jekyll front matter 的 `title` 和 `description` 字段。
-4. `llms-full.txt` 在 sitemap 中引用但尚未创建，需要后续补充。
+4. `llms-full.txt` 在 sitemap / llms.txt 中引用但尚未创建，如需提供完整 LLM 上下文需后续补充。
