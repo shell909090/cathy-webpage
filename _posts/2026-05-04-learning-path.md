@@ -1,17 +1,17 @@
 ---
 layout: post
-title: SpeakUp 学习路径｜儿童英语、成人口语、零基础、雅思口语、商务英语
+title: 畅言abc 学习路径｜儿童英语、成人口语、零基础、雅思口语、商务英语
 date: 2026-05-04
 permalink: /learning-path/
 nav_title: 学习路径
 heading: 不同年龄、不同基础、不同目标，英语学习路径不一样
 description: >-
-  SpeakUp 根据不同年龄、英语基础和学习目标，提供儿童英语启蒙、自然拼读、绘本伴读、阅读理解、KET/PET 口语、成人零基础、日常口语、旅游英语、商务英语和雅思口语等学习路径。
+  畅言abc 根据不同年龄、英语基础和学习目标，提供儿童英语启蒙、自然拼读、绘本伴读、阅读理解、KET/PET 口语、成人零基础、日常口语、旅游英语、商务英语和雅思口语等学习路径。
 ---
 
 <section class="v-section v-section-white">
   <div class="v-section-inner">
-    <p class="v-section-subtitle">不要先问"报什么课"，先问自己想解决什么问题。英语学习不是所有人都走同一条路。儿童、青少年、成人的学习目标不同；零基础、口语弱、阅读弱、雅思口语、商务英语和旅游英语，也需要不同的课堂设计。SpeakUp 会根据学习者的年龄、基础、目标和可投入频次，匹配更适合的一对一外教课。</p>
+    <p class="v-section-subtitle">不要先问"报什么课"，先问自己想解决什么问题。英语学习不是所有人都走同一条路。儿童、青少年、成人的学习目标不同；零基础、口语弱、阅读弱、雅思口语、商务英语和旅游英语，也需要不同的课堂设计。畅言abc 会根据学习者的年龄、基础、目标和可投入频次，匹配更适合的一对一外教课。</p>
   </div>
 </section>
 
@@ -104,7 +104,7 @@ description: >-
 <section class="v-section v-section-alt v-section-center">
   <div class="v-section-inner">
     <h2 class="v-section-title">想提升听力和口语，建议每周 3 次以上</h2>
-    <p class="v-section-subtitle">语言学习非常依赖频次。尤其是听力和口语能力，需要反复输入、反复回应和反复纠正。SpeakUp 建议每周至少 3 次以上外教课。稳定频次能帮助学习者更快形成语感、表达习惯和英语反应速度。</p>
+    <p class="v-section-subtitle">语言学习非常依赖频次。尤其是听力和口语能力，需要反复输入、反复回应和反复纠正。畅言abc 建议每周至少 3 次以上外教课。稳定频次能帮助学习者更快形成语感、表达习惯和英语反应速度。</p>
     <div class="v-stats-row">
       <div class="v-stat">
         <div class="v-stat-number">3次/周</div>
@@ -121,7 +121,7 @@ description: >-
 <section class="v-section v-section-cool">
   <div class="v-section-inner v-section-center">
     <h2 class="v-section-title">从当前基础开始，不需要等"准备好了"才学</h2>
-    <p class="v-section-subtitle">很多学习者担心自己基础太差，跟不上外教课。其实一对一课堂的优势就在于可以从当前水平开始。零基础成人可以从最基础的日常表达开始；儿童启蒙可以从图片、故事、绘本和自然拼读开始；商务英语学习者可以从真实工作场景开始；雅思口语学习者可以从话题回答结构开始。外教会根据学生水平调整语速、问题难度和课堂内容。</p>
+    <p class="v-section-subtitle">很多学习者担心自己基础太差，跟不上外教课。其实一对一课堂的优势就在于可以从当前水平开始。零基础成人可以从最基础的日常表达开始。儿童启蒙可以从图片、故事、绘本和自然拼读开始。商务英语学习者可以从真实工作场景开始。雅思口语学习者可以从话题回答结构开始。外教会根据学生水平调整语速、问题难度和课堂内容。</p>
     <div class="v-illustration v-illustration-sm">{% include svg/icon-path.svg %}</div>
   </div>
 </section>
@@ -131,7 +131,10 @@ description: >-
     <div class="v-cta-banner">
       <h2>不确定自己适合哪条学习路径？</h2>
       <p>告诉我们年龄、基础和目标，我们帮你匹配课程方向和外教老师。</p>
-      <a href="#" class="v-btn">预约试听</a>
+      <div class="v-cta-group">
+        <a href="#" class="v-btn">预约试听</a>
+        <a href="#" class="v-btn v-btn-outline">咨询学习路径</a>
+      </div>
     </div>
   </div>
 </section>

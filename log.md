@@ -2,12 +2,11 @@
 
 ## 同步时间
 
-2026-05-11
+2026-05-15
 
 ## 上游来源
 
-- 内容源: `~/GEO/speakup-website-v2/`
-- 技术配置源: `~/GEO/speakup-website-v2-config/`
+- 内容源: `~/GEO/畅言abc官网 v1/`
 
 ## 文件对应关系
 
@@ -20,10 +19,8 @@
 | 3 | `_posts/2026-05-03-teachers.md` | `03-外教团队与教学方式.md` | `/teacher-team/` |
 | 4 | `_posts/2026-05-04-learning-path.md` | `05-学习路径.md` | `/learning-path/` |
 | 5 | `_posts/2026-05-05-faq.md` | `06-FAQ常见问题.md` | `/faq/` |
-| 6 | `_posts/2026-05-06-about-speakup.md` | `07-关于SpeakUp-预约试听.md` | `/about-trial/` |
+| 6 | `_posts/2026-05-06-about-speakup.md` | `07-关于畅言abc-预约试听.md` | `/about-trial/` |
 | 7 | `_posts/2026-05-07-philippine-teachers.md` | `04-菲律宾外教优势.md` | `/philippines-teacher-advantages/` |
-
-> 注: `04-菲律宾外教优势.md` 在上游中没有对应 _posts 文章，本次作为新文章新增（编号 7）。
 
 ### 技术配置文件
 

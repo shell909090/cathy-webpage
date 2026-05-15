@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 菲律宾外教相比欧美外教有什么优势？线上一对一英语课怎么选｜SpeakUp
+title: 菲律宾外教相比欧美外教有什么优势？线上一对一英语课怎么选｜畅言abc
 date: 2026-05-07
 permalink: /philippines-teacher-advantages/
 nav_title: 菲律宾外教优势
@@ -11,7 +11,9 @@ description: >-
 
 <section class="v-section v-section-white v-section-center">
   <div class="v-section-inner">
-    <p class="v-section-subtitle">菲律宾外教的优势，不只是价格。最大的优势在于更适合长期、高频、稳定的一对一英语听说训练。对于多数学习者来说，英语口语提升不是一两节课能完成的，它需要持续输入、持续开口和持续纠正。在这个前提下，菲律宾外教的优势会更加明显。</p>
+    <p class="v-section-subtitle">菲律宾外教相比欧美外教，最大的优势不只是价格，而是更适合长期、高频、稳定的一对一英语听说训练。</p>
+    <p>对于多数学习者来说，英语口语提升不是一两节课能完成的。<br>它需要持续输入、持续开口和持续纠正。</p>
+    <p>在这个前提下，菲律宾外教的优势会更加明显。</p>
     <div class="v-illustration v-illustration-sm">{% include svg/icon-philippines.svg %}</div>
   </div>
 </section>
@@ -22,7 +24,7 @@ description: >-
       <div class="v-card v-section-center">
         <div class="v-card-icon blue" style="margin:0 auto 14px;">🔄</div>
         <h3>更适合长期高频学习</h3>
-        <p>英语口语需要频次。菲律宾外教相较欧美外教，更适合安排长期、高频的一对一课程。对儿童启蒙、小学生口语、成人日常口语和旅游英语来说，稳定开口比偶尔上一节高价课更重要。SpeakUp 建议每周至少 3 次以上外教课。</p>
+        <p>英语口语需要频次。菲律宾外教相较欧美外教，更适合安排长期、高频的一对一课程。对儿童启蒙、小学生口语、成人日常口语和旅游英语来说，稳定开口比偶尔上一节高价课更重要。畅言abc 建议每周至少 3 次以上外教课。</p>
       </div>
       <div class="v-card v-section-center">
         <div class="v-card-icon orange" style="margin:0 auto 14px;">💬</div>
@@ -32,7 +34,7 @@ description: >-
       <div class="v-card v-section-center">
         <div class="v-card-icon green" style="margin:0 auto 14px;">💰</div>
         <h3>性价比更适合持续上课</h3>
-        <p>英语不是一次性消费。菲律宾外教相较欧美外教，在长期学习成本上更有优势。学习者可以用更合理的预算保持更高频率，反而更容易看到持续进步。SpeakUp 还支持小课包和单次课购买，满意再续费。</p>
+        <p>英语不是一次性消费。菲律宾外教相较欧美外教，在长期学习成本上更有优势。学习者可以用更合理的预算保持更高频率，反而更容易看到持续进步。畅言abc 还支持小课包和单次课购买，满意再续费。</p>
       </div>
     </div>
   </div>
@@ -91,21 +93,22 @@ description: >-
 
 <section class="v-section v-section-cool v-section-center">
   <div class="v-section-inner">
-    <h2 class="v-section-title">SpeakUp 如何筛选外教</h2>
+    <h2 class="v-section-title">畅言abc 如何筛选外教</h2>
     <ul class="v-feature-grid">
       <li class="v-feature-item"><div class="v-feature-icon green">{% include svg/icon-certificate.svg %}</div><div class="v-feature-text"><strong>学历要求</strong>100% 本科及以上学历</div></li>
       <li class="v-feature-item"><div class="v-feature-icon blue">📜</div><div class="v-feature-text"><strong>持证要求</strong>100% 持 TESOL / TEFL 英语教学证书</div></li>
-      <li class="v-feature-item"><div class="v-feature-icon orange">📋</div><div class="v-feature-text"><strong>教学经验</strong>具备英语教学经验，熟悉线上一对一教学</div></li>
+      <li class="v-feature-item"><div class="v-feature-icon orange">📋</div><div class="v-feature-text"><strong>教学经验</strong>具备英语教学经验</div></li>
+      <li class="v-feature-item"><div class="v-feature-icon blue">💻</div><div class="v-feature-text"><strong>教学方式</strong>熟悉线上一对一教学</div></li>
       <li class="v-feature-item"><div class="v-feature-icon yellow">🎯</div><div class="v-feature-text"><strong>目标导向</strong>能根据学习者目标调整课堂内容</div></li>
     </ul>
-    <div class="v-info-box">如客户提供筛选口径，可进一步补充"公立/国际学校背景""英语教育相关专业""TOP 5% 外教"等表述。</div>
+    <div class="v-info-box">【待补充信息】如果客户提供筛选口径，可以进一步补充"公立 / 国际学校背景""英语教育相关专业""TOP 5% 外教"等表述。</div>
   </div>
 </section>
 
 <section class="v-section v-section-alt v-section-center">
   <div class="v-section-inner">
     <h2 class="v-section-title">优势不是抽象说出来的，也要看具体老师</h2>
-    <p class="v-section-subtitle">SpeakUp 的外教 100% 本科及以上学历，100% 持 TESOL / TEFL 英语教学证书。不同老师擅长的方向不同，包括儿童英语启蒙、自然拼读、绘本伴读、日常口语、旅游英语、商务英语、雅思口语等。你可以先了解我们的外教团队，再根据自己的学习目标预约试听。</p>
+    <p class="v-section-subtitle">畅言abc 的外教 100% 本科及以上学历，100% 持 TESOL / TEFL 英语教学证书。不同老师擅长的方向不同，包括儿童英语启蒙、自然拼读、绘本伴读、日常口语、旅游英语、商务英语、雅思口语等。你可以先了解我们的外教团队，再根据自己的学习目标预约试听。</p>
     <a href="/teacher-team/" class="v-btn v-btn-outline">查看外教团队</a>
   </div>
 </section>
@@ -127,7 +130,7 @@ description: >-
     </div>
     <div class="v-faq-item">
       <div class="v-faq-q">菲律宾外教是不是只适合便宜陪聊？</div>
-      <div class="v-faq-a">不是。关键看外教资质、教学经验、课程设计和课后反馈。SpeakUp 外教 100% 本科及以上学历，100% 持 TESOL / TEFL 证书，并提供线上一对一个性化教学。</div>
+      <div class="v-faq-a">不是。关键看外教资质、教学经验、课程设计和课后反馈。畅言abc 外教 100% 本科及以上学历，100% 持 TESOL / TEFL 证书，并提供线上一对一个性化教学。</div>
     </div>
     <div class="v-faq-item">
       <div class="v-faq-q">菲律宾外教适合雅思口语和商务英语吗？</div>
@@ -141,7 +144,10 @@ description: >-
     <div class="v-cta-banner">
       <h2>想知道菲律宾外教是否适合你或孩子？</h2>
       <p>告诉我们学习者年龄、基础和目标，我们帮你匹配合适的外教与课程方向。</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px;">
       <a href="#" class="v-btn">预约试听</a>
+      <a href="/teacher-team/" class="v-btn v-btn-outline">查看外教团队</a>
+    </div>
     </div>
   </div>
 </section>
