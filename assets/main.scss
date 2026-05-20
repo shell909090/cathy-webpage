@@ -249,12 +249,16 @@ li { margin-bottom: 0.3em; }
   font-weight: 700;
   color: #1A202C;
   margin-bottom: 12px;
+  text-align: center;
 }
 .v-section-subtitle {
   font-size: 1.05rem;
   color: #718096;
   margin-bottom: 24px;
   max-width: 650px;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 /* Center alignment */
@@ -277,6 +281,10 @@ li { margin-bottom: 0.3em; }
   color: #1A202C;
   margin-bottom: 16px;
   line-height: 1.3;
+}
+.v-hero h1 .v-hero-sub {
+  font-size: 2.0rem;
+  font-weight: 600;
 }
 .v-hero .v-hero-desc {
   font-size: 1.1rem;
@@ -704,6 +712,9 @@ li { margin-bottom: 0.3em; }
 .mb-2 { margin-bottom: 16px; }
 .mb-3 { margin-bottom: 24px; }
 
+/* Breaks that only activate on mobile */
+.v-break-mobile { display: none; }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .v-card-grid { grid-template-columns: repeat(2, 1fr); }
@@ -714,6 +725,7 @@ li { margin-bottom: 0.3em; }
   h3 { font-size: 1.15rem; }
   .v-hero { padding: 50px 16px 35px; }
   .v-hero h1 { font-size: 1.8rem; }
+  .v-hero h1 .v-hero-sub { font-size: inherit; font-weight: inherit; }
   .v-hero .v-hero-desc { font-size: 1rem; }
   .v-section { padding: 36px 16px; }
   .v-section-title { font-size: 1.4rem; }
@@ -723,6 +735,7 @@ li { margin-bottom: 0.3em; }
   .v-feature-grid { grid-template-columns: 1fr; }
   .v-cta-banner { padding: 30px 20px; }
   .v-cta-banner h2 { font-size: 1.25rem; }
+  .v-break-mobile { display: inline; }
 }
 
 @media (max-width: 400px) {

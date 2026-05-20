@@ -1,18 +1,18 @@
 ---
 layout: post
-title: 关于畅言abc｜线上一对一英语外教课｜儿童与成人均适合
+title: 关于畅言ABC｜线上一对一英语外教课｜儿童与成人均适合
 date: 2026-05-06
 permalink: /about-trial/
-nav_title: 关于畅言abc-预约试听
-heading: 关于畅言abc
+nav_title: 关于畅言ABC-预约试听
+heading: 关于畅言ABC
 description: >-
-  畅言abc 为儿童、青少年和成人提供线上一对一英语外教课，严选本科及以上学历、100% 持 TESOL / TEFL 证书外教，支持小课包、单次课购买、课后学习群沟通和 0 手续费退款。
+  畅言ABC 为儿童、青少年和成人提供线上一对一英语外教课，严选本科及以上学历、100% 持 TESOL / TEFL 证书外教，支持小课包、单次课购买、课后学习群沟通和 0 手续费退款。
 ---
 
 <section class="v-section v-section-white">
   <div class="v-section-inner v-section-center">
     <h2 class="v-section-title">为儿童和成人对接高质量英语外教</h2>
-    <p class="v-section-subtitle">畅言abc 是一个为儿童、青少年和成人对接高质量英语外教的平台，提供线上一对一英语外教课，重点提升英语听力和口语能力。</p>
+    <p class="v-section-subtitle">畅言ABC 是一个为儿童、青少年和成人对接高质量英语外教的平台，提供线上一对一英语外教课，重点提升英语听力和口语能力。</p>
     <div class="v-illustration v-illustration-md">{% include svg/hero-illustration.svg %}</div>
     <p style="color:#718096;font-size:0.95rem;margin-bottom:6px;">我们服务的学习者包括：</p>
     <ul style="color:#718096;font-size:0.95rem;text-align:left;display:inline-block;padding-left:20px;">
@@ -29,7 +29,7 @@ description: >-
 <section class="v-section v-section-alt">
   <div class="v-section-inner v-section-center">
     <h2 class="v-section-title">我们的外教标准</h2>
-    <p style="color:#718096;font-size:0.95rem;margin-bottom:8px;">畅言abc 外教满足：</p>
+    <p style="color:#718096;font-size:0.95rem;margin-bottom:8px;">畅言ABC 外教满足：</p>
     <ul style="color:#718096;font-size:0.95rem;text-align:left;display:inline-block;padding-left:20px;line-height:2;">
       <li>100% 本科及以上学历</li>
       <li>100% 持 TESOL / TEFL 证书</li>

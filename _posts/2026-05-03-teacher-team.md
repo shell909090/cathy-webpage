@@ -1,19 +1,19 @@
 ---
 layout: post
-title: 畅言abc 外教团队与教学方式｜TESOL/TEFL 持证英语外教｜线上一对一英语课
+title: 畅言ABC 外教团队与教学方式｜TESOL/TEFL 持证英语外教｜线上一对一英语课
 date: 2026-05-03
 permalink: /teacher-team/
 nav_title: 外教团队与教学方式
-heading: 认识畅言abc 的线上一对一英语外教团队
+heading: 认识畅言ABC 的线上一对一英语外教团队
 description: >-
-  认识畅言abc 外教团队。畅言abc 严选本科及以上学历、100% 持 TESOL / TEFL 证书的英语外教，为儿童、青少年和成人提供线上一对一英语课程，覆盖英语启蒙、自然拼读、绘本伴读、日常口语、旅游英语、商务英语和雅思口语等方向。
+  认识畅言ABC 外教团队。畅言ABC 严选本科及以上学历、100% 持 TESOL / TEFL 证书的英语外教，为儿童、青少年和成人提供线上一对一英语课程，覆盖英语启蒙、自然拼读、绘本伴读、日常口语、旅游英语、商务英语和雅思口语等方向。
 ---
 
 <section class="v-section v-section-white">
   <div class="v-section-inner">
     <h2 class="v-section-title" style="text-align:center;">好的外教，不只是会说英语，更要会教英语</h2>
-    <p class="v-section-subtitle">畅言abc 为儿童、青少年和成人对接高质量英语外教。我们的外教 100% 本科及以上学历，100% 持有 TESOL / TEFL 英语教学证书，并具备线上一对一英语教学经验。</p>
-    <p class="v-section-subtitle" style="margin-top:12px;">不同学习者的目标不同：有的孩子需要英语启蒙、自然拼读和绘本伴读；有的学生需要提升口语表达和阅读理解；有的成人需要日常口语、旅游英语、商务英语或雅思口语训练。畅言abc 会根据学习者的基础和目标，匹配合适的外教老师。</p>
+    <p class="v-section-subtitle">畅言ABC 为儿童、青少年和成人对接高质量英语外教。我们的外教 100% 本科及以上学历，100% 持有 TESOL / TEFL 英语教学证书，并具备线上一对一英语教学经验。</p>
+    <p class="v-section-subtitle" style="margin-top:12px;">不同学习者的目标不同：有的孩子需要英语启蒙、自然拼读和绘本伴读；有的学生需要提升口语表达和阅读理解；有的成人需要日常口语、旅游英语、商务英语或雅思口语训练。畅言ABC 会根据学习者的基础和目标，匹配合适的外教老师。</p>
     <div class="v-illustration v-illustration-md">{% include svg/hero-illustration.svg %}</div>
   </div>
 </section>
@@ -21,7 +21,7 @@ description: >-
 <section class="v-section v-section-alt">
   <div class="v-section-inner v-section-center">
     <h2 class="v-section-title">我们看重的不只是英语能力，还有教学能力</h2>
-    <p class="v-section-subtitle">畅言abc 外教满足以下标准：</p>
+    <p class="v-section-subtitle">畅言ABC 外教满足以下标准：</p>
     <div class="v-stats-row" style="margin:20px 0;">
       <div class="v-stat"><div class="v-stat-number">100%</div><div class="v-stat-label">本科及以上学历</div></div>
       <div class="v-stat"><div class="v-stat-number">100%</div><div class="v-stat-label">TESOL / TEFL 持证</div></div>
@@ -39,8 +39,8 @@ description: >-
 
 <section class="v-section v-section-cool">
   <div class="v-section-inner">
-    <h2 class="v-section-title" style="text-align:center;">认识部分畅言abc 外教老师</h2>
-    <p class="v-section-subtitle" style="text-align:center;">以下为 畅言abc 外教团队部分老师简介。每位老师均为菲律宾持证专业教师，100% 本科及以上学历，100% 持 TESOL / TEFL 证书。</p>
+    <h2 class="v-section-title" style="text-align:center;">认识部分畅言ABC 外教老师</h2>
+    <p class="v-section-subtitle" style="text-align:center;">以下为 畅言ABC 外教团队部分老师简介。每位老师均为菲律宾持证专业教师，100% 本科及以上学历，100% 持 TESOL / TEFL 证书。</p>
     <div class="v-card-grid">
       <div class="v-card">
         <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-farah.jpg" alt="Teacher Farah" style="width:100%;height:100%;object-fit:cover;"></div>
@@ -190,11 +190,11 @@ description: >-
     </div>
     <div class="v-faq-item">
       <div class="v-faq-q">怎么知道哪个老师适合我？</div>
-      <div class="v-faq-a">畅言abc 会根据学习者年龄、英语基础和学习目标进行匹配。儿童启蒙、自然拼读、绘本伴读、成人日常口语、旅游英语、商务英语和雅思口语等方向，适合的老师类型会有所不同。</div>
+      <div class="v-faq-a">畅言ABC 会根据学习者年龄、英语基础和学习目标进行匹配。儿童启蒙、自然拼读、绘本伴读、成人日常口语、旅游英语、商务英语和雅思口语等方向，适合的老师类型会有所不同。</div>
     </div>
     <div class="v-faq-item">
       <div class="v-faq-q">老师资料真实吗？</div>
-      <div class="v-faq-a">官网展示的老师照片、资质和简介均应来自 畅言abc 外教团队资料。正式上线前建议补充老师授权、证书说明和资料更新机制。</div>
+      <div class="v-faq-a">官网展示的老师照片、资质和简介均应来自 畅言ABC 外教团队资料。正式上线前建议补充老师授权、证书说明和资料更新机制。</div>
     </div>
   </div>
 </section>
