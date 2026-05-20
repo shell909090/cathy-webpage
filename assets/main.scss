@@ -746,6 +746,8 @@ li { margin-bottom: 0.3em; }
 
 /* Breaks that only activate on mobile */
 .v-break-mobile { display: none; }
+/* Breaks that only activate on desktop (hidden on mobile) */
+.v-break-desktop { display: inline; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
@@ -768,6 +770,7 @@ li { margin-bottom: 0.3em; }
   .v-cta-banner { padding: 30px 20px; }
   .v-cta-banner h2 { font-size: 1.25rem; }
   .v-break-mobile { display: inline; }
+  .v-break-desktop { display: none; }
 }
 
 @media (max-width: 400px) {

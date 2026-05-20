@@ -122,6 +122,22 @@ description: >-
         <p class="v-teacher-meta"><strong>擅长方向：</strong>通用英语 / 雅思备考 / 旅游英语</p>
         <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Anna 老师是来自菲律宾的资深 ESL 外教，持有 TEFL 国际英语教学证书，拥有 5 年+ 线上线下全职英语教学经验，教学功底扎实、授课经验丰富。她精通通用英语、雅思备考、旅游英语三大核心课程，凭借海外服务行业实战经历，能为学员提供更贴近真实场景的英语训练。</p>
       </div>
+      <div class="v-card">
+        <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-jona.jpg" alt="Teacher Jona" style="width:100%;height:100%;object-fit:cover;"></div>
+        <h3 style="text-align:center;">Teacher Jona</h3>
+        <p class="v-teacher-meta"><strong>学历背景：</strong>英语教育专业优等毕业 / LPT 持证专业教师</p>
+        <p class="v-teacher-meta"><strong>教学证书：</strong>TESOL + TEYL 少儿英语教学认证</p>
+        <p class="v-teacher-meta"><strong>擅长方向：</strong>会话英语 / 商务英语 / 旅游英语 / 雅思口语</p>
+        <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Jona 老师是菲律宾官方持证专业教师（LPT），英语教育专业优等毕业，持有 TESOL 国际英语教学认证和 TEYL 少儿英语教学认证。拥有近 10 年全职英语教学经验，线上线下双场景授课，教过不同国籍、全年龄段、全水平学员，精通会话英语、商务英语、旅行英语和雅思口语专项。教学风格冷静沉稳、耐心友好，以简单易懂、趣味互动的方式拆解知识点，曾获"优秀教师奖"。</p>
+      </div>
+      <div class="v-card">
+        <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-jen.jpg" alt="Teacher Jen" style="width:100%;height:100%;object-fit:cover;"></div>
+        <h3 style="text-align:center;">Teacher Jen</h3>
+        <p class="v-teacher-meta"><strong>学历背景：</strong>菲律宾专业教师资格证</p>
+        <p class="v-teacher-meta"><strong>教学证书：</strong>TESOL 国际英语教学证书</p>
+        <p class="v-teacher-meta"><strong>擅长方向：</strong>少儿英语 / 全年龄段口语 / 零基础入门</p>
+        <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Jen 老师持有菲律宾专业教师资格证和 TESOL 国际英语教学证书，长期担任教会专属英语老师，专注儿童系统化教学，同时拥有多年线上英语教学经验，适配全年龄段、全基础学员。秉持"开口说，用心学，共成长，常坚持"的教学理念，系统覆盖听、说、读、写四大模块，夯实语法、词汇、口语表达。采用自然化趣味教学法，融入生活化场景，通过引导式对话和正向鼓励，解决不敢开口、表达不自信等痛点，专业严谨兼具温柔耐心。</p>
+      </div>
     </div>
   </div>
 </section>
