@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="16" fill="#FFF5F0"/>
-  <circle cx="32" cy="22" r="10" fill="#FF6B35" opacity="0.8"/>
-  <circle cx="29" cy="19" r="2" fill="#fff"/>
-  <circle cx="35" cy="19" r="2" fill="#fff"/>
-  <path d="M27 25 Q32 28 37 25" stroke="#fff" stroke-width="1.5" fill="none"/>
-  <rect x="22" y="34" width="20" height="14" rx="4" fill="#FF6B35" opacity="0.25"/>
-  <rect x="28" y="38" width="8" height="3" rx="1.5" fill="#FF6B35" opacity="0.6"/>
-  <text x="32" y="57" text-anchor="middle" font-size="7" fill="#FF6B35">ADULT</text>
+  <rect width="64" height="64" rx="16" fill="#7C3AED"/>
+  <circle cx="32" cy="20" r="7" fill="#EDE9FE"/>
+  <rect x="24" y="29" width="16" height="18" rx="5" fill="#EDE9FE"/>
+  <rect x="28" y="33" width="8" height="2" rx="1" fill="#7C3AED" opacity="0.4"/>
+  <rect x="20" y="49" width="24" height="5" rx="2.5" fill="#A78BFA"/>
+  <rect x="20" y="38" width="24" height="5" rx="2.5" fill="#C4B5FD"/>
+  <rect x="30" y="40" width="10" height="1.5" rx="0.75" fill="#7C3AED" opacity="0.3"/>
+  <circle cx="25" cy="14" r="4" fill="#A78BFA" opacity="0.5"/>
+  <circle cx="39" cy="14" r="4" fill="#A78BFA" opacity="0.5"/>
 </svg>

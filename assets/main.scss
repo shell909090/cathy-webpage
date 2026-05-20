@@ -394,6 +394,38 @@ li { margin-bottom: 0.3em; }
 .v-card ul { padding-left: 1.2em; }
 .v-card ul li { margin-bottom: 4px; }
 
+/* Course tag grid (2-column inside cards) */
+.v-course-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.v-course-grid li {
+  background: #F7FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  padding: 7px 10px;
+  font-size: 0.85rem;
+  color: #4A5568;
+  text-align: center;
+  margin: 0;
+}
+
+/* In two-column layouts, put card icons inline with titles */
+.v-two-col .v-card-icon {
+  float: left;
+  margin-right: 14px;
+  margin-bottom: 0;
+}
+.v-two-col .v-card h3 {
+  line-height: 48px;
+  min-height: 48px;
+  margin-bottom: 8px;
+}
+
 /* Teacher card special */
 .v-teacher-card {
   display: flex;
