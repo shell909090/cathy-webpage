@@ -91,8 +91,8 @@ description: >-
       </ul>
       <p>我们会根据这些信息，帮助匹配合适的外教和课程方向。</p>
       <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px;">
-        <a href="#" class="v-btn">预约试听</a>
-        <a href="#" class="v-btn v-btn-outline">咨询课程方向</a>
+        <a href="https://work.weixin.qq.com/ca/cawcdeb31aa872a4b2" class="v-btn">预约试听</a>
+        <a href="https://work.weixin.qq.com/ca/cawcdeb31aa872a4b2" class="v-btn v-btn-outline">咨询课程方向</a>
       </div>
     </div>
   </div>

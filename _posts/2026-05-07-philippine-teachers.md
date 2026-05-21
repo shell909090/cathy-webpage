@@ -92,18 +92,17 @@ description: >-
   </div>
 </section>
 
-<section class="v-section v-section-cool v-section-center">
+<section class="v-section v-section-cool">
   <div class="v-section-inner">
     <h2 class="v-section-title">畅言ABC 如何筛选外教</h2>
     <p style="color:#718096;margin-bottom:16px;">畅言ABC 对外教有明确要求：</p>
-    <ul class="v-feature-grid">
+    <ul class="v-feature-grid" style="text-align:left;">
       <li class="v-feature-item"><div class="v-feature-icon green">{% include svg/icon-certificate.svg %}</div><div class="v-feature-text"><strong>学历要求</strong>100% 本科及以上学历</div></li>
       <li class="v-feature-item"><div class="v-feature-icon blue">📜</div><div class="v-feature-text"><strong>持证要求</strong>100% 持 TESOL / TEFL 英语教学证书</div></li>
       <li class="v-feature-item"><div class="v-feature-icon orange">📋</div><div class="v-feature-text"><strong>教学经验</strong>具备英语教学经验</div></li>
       <li class="v-feature-item"><div class="v-feature-icon blue">💻</div><div class="v-feature-text"><strong>教学方式</strong>熟悉线上一对一教学</div></li>
       <li class="v-feature-item"><div class="v-feature-icon yellow">🎯</div><div class="v-feature-text"><strong>目标导向</strong>能根据学习者目标调整课堂内容</div></li>
     </ul>
-    <div class="v-info-box">【待补充信息】如果客户提供筛选口径，可以进一步补充"公立 / 国际学校背景""英语教育相关专业""TOP 5% 外教"等表述。</div>
   </div>
 </section>
 
@@ -147,7 +146,7 @@ description: >-
       <h2>想知道菲律宾外教是否适合你或孩子？</h2>
       <p>告诉我们学习者年龄、基础和目标，我们帮你匹配合适的外教与课程方向。</p>
       <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px;">
-        <a href="#" class="v-btn">预约试听</a>
+        <a href="https://work.weixin.qq.com/ca/cawcde0fd0ea8a9561" class="v-btn">预约试听</a>
         <a href="/teacher-team/" class="v-btn v-btn-outline">查看外教团队</a>
       </div>
     </div>
