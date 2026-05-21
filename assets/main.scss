@@ -447,8 +447,8 @@ li { margin-bottom: 0.3em; }
   margin-bottom: 16px;
 }
 .v-teacher-photo {
-  width: 100px;
-  height: 100px;
+  width: 120px;
+  height: 120px;
   border-radius: 50%;
   background: #F0F7FF;
   flex-shrink: 0;
@@ -456,6 +456,7 @@ li { margin-bottom: 0.3em; }
   align-items: center;
   justify-content: center;
   overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
 }
 .v-teacher-photo img { width: 100%; height: 100%; object-fit: cover; }
 .v-teacher-info { flex: 1; }
@@ -473,7 +474,10 @@ li { margin-bottom: 0.3em; }
 
 @media (max-width: 600px) {
   .v-teacher-card { flex-direction: column; align-items: center; text-align: center; }
-  .v-teacher-photo { width: 80px; height: 80px; }
+}
+/* Responsive teacher photos */
+@media (max-width: 767px) {
+  .v-teacher-photo { width: 90px; height: 90px; }
 }
 
 /* ---------- Stats row ---------- */
