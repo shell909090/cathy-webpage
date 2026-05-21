@@ -33,7 +33,7 @@ description: >-
       <li class="v-feature-item"><div class="v-feature-icon orange">🎯</div><div class="v-feature-text"><strong>因材施教</strong>能根据学生水平调整课堂节奏，能围绕听力、口语和表达目标训练</div></li>
       <li class="v-feature-item"><div class="v-feature-icon yellow">💬</div><div class="v-feature-text"><strong>课后沟通</strong>能进行课后沟通和学习反馈</div></li>
     </ul>
-    <div class="v-info-box">【待补充信息】如果官网需要使用"TOP 5% 外教"表述，建议补充筛选口径，例如录取率、试讲通过率、面试标准、学生评分机制或教学考核机制。没有明确口径前，建议使用"严选高质量外教"。</div>
+
   </div>
 </section>
 
@@ -49,6 +49,7 @@ description: >-
         <p class="v-teacher-meta"><strong>教学证书：</strong>TEFL（优秀等级）/ PRC 专业教师执业证书</p>
         <p class="v-teacher-meta"><strong>擅长方向：</strong>青少年英语 / 成人英语口语提升</p>
         <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Farah 老师是菲律宾官方持证专业教师，持有 PRC 专业教师执业证书，同时拥有 TEFL 国际英语教师资格认证（优秀等级），本科主修英语教育专业并以优等荣誉毕业，教学理论扎实、执教资质齐全。她拥有多年一线英语教学、班级管理与学术协调经验，以及多年在线一对一授课经验，精准把握学员学习特点，擅长打造趣味互动、包容支持的课堂氛围，用科学方法引导学员自信开口、稳步提升英语综合能力。</p>
+        <a href="https://work.weixin.qq.com/ca/cawcdeb31aa872a4b2" target="_blank" rel="noopener" class="v-btn v-btn-primary v-btn-sm v-teacher-trial-btn">预约免费试听</a>
       </div>
       <div class="v-card">
         <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-pat.jpg" alt="Teacher Pat" style="width:100%;height:100%;object-fit:cover;"></div>
@@ -57,6 +58,7 @@ description: >-
         <p class="v-teacher-meta"><strong>教学证书：</strong>TESOL 国际英语教学认证</p>
         <p class="v-teacher-meta"><strong>擅长方向：</strong>全年龄段英语 / 综合口语提升</p>
         <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Pat 老师是一名拥有 10 年+ 英语在线教学经验的资深外教，持有 TESOL 国际英语教学认证，先后在多家知名英语教学机构任职，具备扎实的线下授课与长期线上教学经验，教学功底深厚、方法成熟。课堂风格专业且趣味十足，善于激发学员学习兴趣。</p>
+        <a href="https://work.weixin.qq.com/ca/cawcdeb31aa872a4b2" target="_blank" rel="noopener" class="v-btn v-btn-primary v-btn-sm v-teacher-trial-btn">预约免费试听</a>
       </div>
       <div class="v-card">
         <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-sherry.jpg" alt="Teacher Sherry" style="width:100%;height:100%;object-fit:cover;"></div>
@@ -65,6 +67,7 @@ description: >-
         <p class="v-teacher-meta"><strong>教学证书：</strong>TEFL 国际英语教学证书 / PRC 执业教师资质</p>
         <p class="v-teacher-meta"><strong>擅长方向：</strong>少儿英语启蒙 / 青少年英语</p>
         <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Sherry 老师是来自菲律宾的官方持证专业英语教师，拥有中学教育（英语主修）学士学位，英语专业毕业的她同时持有菲律宾国家颁发（PRC）执业教师资质，以及 TEFL 国际英语教学认证，教学资质齐全、专业功底扎实。她拥有多年线上英语教学经验，授课学员覆盖全年龄段、全水平学习者，课堂趣味十足、轻松易懂、适配性强。</p>
+        <a href="https://work.weixin.qq.com/ca/cawcdeb31aa872a4b2" target="_blank" rel="noopener" class="v-btn v-btn-primary v-btn-sm v-teacher-trial-btn">预约免费试听</a>
       </div>
       <div class="v-card">
         <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-ram.jpg" alt="Teacher Ram" style="width:100%;height:100%;object-fit:cover;"></div>
@@ -73,6 +76,7 @@ description: >-
         <p class="v-teacher-meta"><strong>教学证书：</strong>TEFL 国际英语教学证书</p>
         <p class="v-teacher-meta"><strong>擅长方向：</strong>日常口语 / 成人英语</p>
         <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Ram 老师是来自菲律宾的专业外教，持有 TEFL 国际英语教学证书，拥有传播学文学士学位，语言专业功底扎实。善于引导学生自信开口，课堂氛围轻松自然，适合零基础及初级水平学员。</p>
+        <a href="https://work.weixin.qq.com/ca/cawcdeb31aa872a4b2" target="_blank" rel="noopener" class="v-btn v-btn-primary v-btn-sm v-teacher-trial-btn">预约免费试听</a>
       </div>
       <div class="v-card">
         <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-cedeline.jpg" alt="Teacher Cedeline" style="width:100%;height:100%;object-fit:cover;"></div>
@@ -81,6 +85,7 @@ description: >-
         <p class="v-teacher-meta"><strong>教学证书：</strong>TESOL / PRC 执业教师资质（LET 通过）</p>
         <p class="v-teacher-meta"><strong>擅长方向：</strong>青少年英语 / 成人英语口语提升</p>
         <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Cedeline 老师是来自菲律宾的官方持证专业英语教师，拥有菲律宾顶尖公立院校——菲律宾理工大学（Polytechnic University of the Philippines）中等教育英语专业学士学位，以优异成绩通过菲律宾教师资格证考试（LET），获菲律宾专业管理委员会（PRC）颁发的执业教师资质，资质齐全、科班出身。她拥有丰富的线上加线下全场景教学经验，覆盖 3-18 岁少儿、青少年及成人全年龄段，因材施教能力突出。</p>
+        <a href="https://work.weixin.qq.com/ca/cawcdeb31aa872a4b2" target="_blank" rel="noopener" class="v-btn v-btn-primary v-btn-sm v-teacher-trial-btn">预约免费试听</a>
       </div>
       <div class="v-card">
         <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-mary.jpg" alt="Teacher Mary" style="width:100%;height:100%;object-fit:cover;"></div>
@@ -89,6 +94,7 @@ description: >-
         <p class="v-teacher-meta"><strong>教学证书：</strong>TESOL / TEFL 英语教学证书</p>
         <p class="v-teacher-meta"><strong>擅长方向：</strong>全年龄段英语 / 一对一在线口语</p>
         <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Mary 老师拥有中学教育（主修英语）学士学位，英语专业出身的她始终怀揣对英语教学的热忱，深耕线上英语教学领域多年，具备丰富的全年龄段、跨背景学员教学经验，以及丰富的一对一在线英语口语教学经验。教学耐心细致，善于发现学生薄弱点并针对性提升。</p>
+        <a href="https://work.weixin.qq.com/ca/cawcdeb31aa872a4b2" target="_blank" rel="noopener" class="v-btn v-btn-primary v-btn-sm v-teacher-trial-btn">预约免费试听</a>
       </div>
       <div class="v-card">
         <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-ar.jpg" alt="Teacher A.R" style="width:100%;height:100%;object-fit:cover;"></div>
@@ -97,6 +103,7 @@ description: >-
         <p class="v-teacher-meta"><strong>教学证书：</strong>TEFL + TESOL 双国际英语教学认证 / LPT 持证专业教师</p>
         <p class="v-teacher-meta"><strong>擅长方向：</strong>全年龄段英语 / 跨文化英语教学</p>
         <p style="font-size:0.85rem;color:#718096;margin-top:8px;">A.R 老师是来自菲律宾的官方持证专业教师（LPT），毕业于体育教育本科专业，同时持有 TEFL+TESOL 双国际英语教学认证，教学资质完备、专业功底扎实。教学足迹遍布菲律宾、泰国两国，积累了全年龄段英语教学经验，深谙不同年龄段学员的学习特点，能因材施教为每位学员匹配合适的教学方法。</p>
+        <a href="https://work.weixin.qq.com/ca/cawcdeb31aa872a4b2" target="_blank" rel="noopener" class="v-btn v-btn-primary v-btn-sm v-teacher-trial-btn">预约免费试听</a>
       </div>
       <div class="v-card">
         <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-kayla.jpg" alt="Teacher Kayla" style="width:100%;height:100%;object-fit:cover;"></div>
@@ -105,6 +112,7 @@ description: >-
         <p class="v-teacher-meta"><strong>教学证书：</strong>TEFL / TESOL 英语教学证书</p>
         <p class="v-teacher-meta"><strong>擅长方向：</strong>少儿英语 / 成人专属教学方案</p>
         <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Kayla 老师毕业于英语教育专业，她深谙科学教学逻辑，能够根据学员的水平和学习需求，定制清晰、高效的专属教学方案。专注于帮助学员自信开口、稳步提升英语能力，是一位非常耐心、用心负责的优秀外教。</p>
+        <a href="https://work.weixin.qq.com/ca/cawcdeb31aa872a4b2" target="_blank" rel="noopener" class="v-btn v-btn-primary v-btn-sm v-teacher-trial-btn">预约免费试听</a>
       </div>
       <div class="v-card">
         <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-may.jpg" alt="Teacher May" style="width:100%;height:100%;object-fit:cover;"></div>
@@ -113,6 +121,7 @@ description: >-
         <p class="v-teacher-meta"><strong>教学证书：</strong>TEFL 国际英语教学证书</p>
         <p class="v-teacher-meta"><strong>擅长方向：</strong>儿童英语 / 成人语法与口语</p>
         <p style="font-size:0.85rem;color:#718096;margin-top:8px;">May 老师是来自菲律宾的专业英语外教，持有 TEFL 国际英语教学证书，拥有文学学士学位，英语功底扎实，教学资质完备。她拥有丰富的儿童与成人英语教学经验，长期在教会开展英语教学，专注帮助不同年龄段学员系统性提升语法、发音、词汇与口语表达能力，适合各阶段学员长期学习。</p>
+        <a href="https://work.weixin.qq.com/ca/cawcdeb31aa872a4b2" target="_blank" rel="noopener" class="v-btn v-btn-primary v-btn-sm v-teacher-trial-btn">预约免费试听</a>
       </div>
       <div class="v-card">
         <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-anna.jpg" alt="Teacher Anna" style="width:100%;height:100%;object-fit:cover;"></div>
@@ -121,6 +130,7 @@ description: >-
         <p class="v-teacher-meta"><strong>教学证书：</strong>TEFL 国际英语教学证书</p>
         <p class="v-teacher-meta"><strong>擅长方向：</strong>通用英语 / 雅思备考 / 旅游英语</p>
         <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Anna 老师是来自菲律宾的资深 ESL 外教，持有 TEFL 国际英语教学证书，拥有 5 年+ 线上线下全职英语教学经验，教学功底扎实、授课经验丰富。她精通通用英语、雅思备考、旅游英语三大核心课程，凭借海外服务行业实战经历，能为学员提供更贴近真实场景的英语训练。</p>
+        <a href="https://work.weixin.qq.com/ca/cawcdeb31aa872a4b2" target="_blank" rel="noopener" class="v-btn v-btn-primary v-btn-sm v-teacher-trial-btn">预约免费试听</a>
       </div>
       <div class="v-card">
         <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-jona.jpg" alt="Teacher Jona" style="width:100%;height:100%;object-fit:cover;"></div>
@@ -129,6 +139,7 @@ description: >-
         <p class="v-teacher-meta"><strong>教学证书：</strong>TESOL + TEYL 少儿英语教学认证</p>
         <p class="v-teacher-meta"><strong>擅长方向：</strong>会话英语 / 商务英语 / 旅游英语 / 雅思口语</p>
         <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Jona 老师是菲律宾官方持证专业教师（LPT），英语教育专业优等毕业，持有 TESOL 国际英语教学认证和 TEYL 少儿英语教学认证。拥有近 10 年全职英语教学经验，线上线下双场景授课，教过不同国籍、全年龄段、全水平学员，精通会话英语、商务英语、旅行英语和雅思口语专项。教学风格冷静沉稳、耐心友好，以简单易懂、趣味互动的方式拆解知识点，曾获"优秀教师奖"。</p>
+        <a href="https://work.weixin.qq.com/ca/cawcdeb31aa872a4b2" target="_blank" rel="noopener" class="v-btn v-btn-primary v-btn-sm v-teacher-trial-btn">预约免费试听</a>
       </div>
       <div class="v-card">
         <div class="v-teacher-photo" style="margin:0 auto 12px;"><img src="{{ site.baseurl }}assets/teachers/changyanabc-teacher-jen.jpg" alt="Teacher Jen" style="width:100%;height:100%;object-fit:cover;"></div>
@@ -137,6 +148,7 @@ description: >-
         <p class="v-teacher-meta"><strong>教学证书：</strong>TESOL 国际英语教学证书</p>
         <p class="v-teacher-meta"><strong>擅长方向：</strong>少儿英语 / 全年龄段口语 / 零基础入门</p>
         <p style="font-size:0.85rem;color:#718096;margin-top:8px;">Jen 老师持有菲律宾专业教师资格证和 TESOL 国际英语教学证书，长期担任教会专属英语老师，专注儿童系统化教学，同时拥有多年线上英语教学经验，适配全年龄段、全基础学员。秉持"开口说，用心学，共成长，常坚持"的教学理念，系统覆盖听、说、读、写四大模块，夯实语法、词汇、口语表达。采用自然化趣味教学法，融入生活化场景，通过引导式对话和正向鼓励，解决不敢开口、表达不自信等痛点，专业严谨兼具温柔耐心。</p>
+        <a href="https://work.weixin.qq.com/ca/cawcdeb31aa872a4b2" target="_blank" rel="noopener" class="v-btn v-btn-primary v-btn-sm v-teacher-trial-btn">预约免费试听</a>
       </div>
     </div>
   </div>

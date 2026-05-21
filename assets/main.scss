@@ -371,6 +371,15 @@ li { margin-bottom: 0.3em; }
   transition: transform 0.2s, box-shadow 0.2s;
   border: 1px solid #EDF2F7;
 }
+/* Teacher card grid: flex column so trial button pins to bottom */
+.v-card-grid .v-card {
+  display: flex;
+  flex-direction: column;
+}
+.v-card-grid .v-card .v-teacher-trial-btn {
+  margin-top: 16px;
+  width: 100%;
+}
 .v-card:hover {
   transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(0,0,0,0.08);
