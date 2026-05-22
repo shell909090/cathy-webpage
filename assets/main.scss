@@ -2,7 +2,7 @@
 ---
 
 /* ============================================================
-   VIPKid-inspired theme for SpeakUp English
+   VIPKid-inspired theme for 畅言ABC English
    ============================================================
    Colors:
      Orange:  #FF6B35  (primary CTA / accent)
@@ -362,6 +362,21 @@ li { margin-bottom: 0.3em; }
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
+}
+/* 3-column grid with card-like items */
+.v-standard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.v-standard-grid-item {
+  padding: 14px;
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #EDF2F7;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
 }
 .v-card {
   background: #fff;
@@ -765,6 +780,7 @@ li { margin-bottom: 0.3em; }
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .v-card-grid { grid-template-columns: repeat(2, 1fr); }
+  .v-standard-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 767px) {
   h1 { font-size: 1.7rem; }
@@ -779,6 +795,7 @@ li { margin-bottom: 0.3em; }
   .v-stats-row { gap: 20px; }
   .v-stat-number { font-size: 1.7rem; }
   .v-card-grid { grid-template-columns: 1fr; }
+  .v-standard-grid { grid-template-columns: 1fr; }
   .v-feature-grid { grid-template-columns: 1fr; }
   .v-cta-banner { padding: 30px 20px; }
   .v-cta-banner h2 { font-size: 1.25rem; }
@@ -790,6 +807,44 @@ li { margin-bottom: 0.3em; }
   .v-hero .v-hero-tags { gap: 6px; }
   .v-hero .v-tag { padding: 5px 12px; font-size: 0.8rem; }
   .v-btn { padding: 12px 28px; font-size: 0.95rem; }
+}
+
+/* ============================================================
+   FAQ Accordion — scoped to .v-faq-accordion wrapper
+   ============================================================ */
+
+.v-faq-accordion .v-faq-item {
+  cursor: pointer;
+  border: 1px solid #E2E8F0;
+}
+
+.v-faq-accordion .v-faq-item.open {
+  border-color: #FF6B35;
+}
+
+.v-faq-accordion .v-faq-q::after {
+  transition: transform 0.2s;
+}
+
+.v-faq-accordion .v-faq-item.open .v-faq-q::after {
+  content: "−";
+}
+
+.v-faq-accordion .v-faq-a {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 20px;
+  transition: max-height 0.35s ease, padding 0.35s ease;
+}
+
+.v-faq-accordion .v-faq-item.open .v-faq-a {
+  max-height: 300px;
+  padding: 12px 20px 16px;
+}
+
+.v-faq-accordion .v-faq-item:not(.open) .v-faq-a {
+  max-height: 0;
+  padding: 0 20px;
 }
 
 /* ---------- Print ---------- */

@@ -11,10 +11,9 @@ description: >-
 
 <section class="v-section v-section-white v-section-center">
   <div class="v-section-inner">
-    <h2 class="v-section-title">菲律宾外教的优势，不只是价格</h2>
-    <p class="v-section-subtitle">菲律宾外教相比欧美外教，最大的优势不只是价格，而是更适合长期、高频、稳定的一对一英语听说训练。</p>
-    <p>对于多数学习者来说，英语口语提升不是一两节课能完成的。<br>它需要持续输入、持续开口和持续纠正。</p>
-    <p>在这个前提下，菲律宾外教的优势会更加明显。</p>
+    <p style="font-size:1.25rem;font-weight:700;color:#FF6B35;margin-bottom:12px;line-height:1.6;">我们在选择外教的时候，重点是选一位专业的外教，而不是挑选外教的国籍。</p>
+    <h2 class="v-section-title">菲律宾外教的优势，远不只是价格</h2>
+    <p>对于多数学习者来说，英语口语的提升需要长期、高频、稳定的一对一英语听说训练。菲律宾外教在这方面的优势非常明显。</p>
     <div class="v-illustration v-illustration-sm">{% include svg/icon-philippines-teacher.svg %}</div>
   </div>
 </section>
@@ -22,20 +21,35 @@ description: >-
 <section class="v-section v-section-cool">
   <div class="v-section-inner">
     <div class="v-card-grid">
-      <div class="v-card v-section-center">
-        <div class="v-card-icon blue" style="margin:0 auto 14px;">🔄</div>
-        <h3>更适合长期高频学习</h3>
-        <p>英语口语需要频次。如果每周只上一节课，学习者很难形成稳定语感和表达习惯。菲律宾外教相较欧美外教，更适合安排长期、高频的一对一课程。对儿童启蒙、小学生口语、成人日常口语和旅游英语来说，稳定开口比偶尔上一节高价课更重要。畅言ABC 建议每周至少 3 次以上外教课，以帮助学习者形成稳定听说反应。</p>
+      <div class="v-card">
+        <div class="v-card-icon blue" style="margin:0 auto 14px;">💰</div>
+        <h3 style="text-align:center;">课时费低，性价比高</h3>
+        <p style="font-size:0.85rem;color:#4A5568;">同等时长下，菲律宾外教课程价格远低于欧美外教。学习者用更合理的预算保持更高频次，长期坚持更容易看到进步。</p>
       </div>
-      <div class="v-card v-section-center">
-        <div class="v-card-icon orange" style="margin:0 auto 14px;">💬</div>
-        <h3>互动积极，适合练听说</h3>
-        <p>菲律宾外教普遍熟悉线上英语教学和口语陪练场景。在一对一课堂中，外教可以持续引导学生回答、复述、表达和纠正。这类课堂尤其适合不敢开口的孩子、零基础成人、想练日常交流的人、需要旅游英语的人、想提升商务表达的人、需要雅思口语陪练的人。</p>
+      <div class="v-card">
+        <div class="v-card-icon orange" style="margin:0 auto 14px;">🎓</div>
+        <h3 style="text-align:center;">老师专业程度高</h3>
+        <p style="font-size:0.85rem;color:#4A5568;">菲律宾英语教学产业成熟规范，外教多为全职专业教师，持有TESOL/TEFL证书。相比兼职欧美外教，专业菲教教学质量更有保障。</p>
       </div>
-      <div class="v-card v-section-center">
-        <div class="v-card-icon green" style="margin:0 auto 14px;">💰</div>
-        <h3>性价比更适合持续上课</h3>
-        <p>英语不是一次性消费。如果目标是真正提升听力和口语，学习周期通常不会太短。菲律宾外教相较欧美外教，在长期学习成本上更有优势。学习者可以用更合理的预算保持更高频率，反而更容易看到持续进步。畅言ABC 还支持小课包和单次课购买，满意再续费，降低一次性囤课风险。</p>
+      <div class="v-card">
+        <div class="v-card-icon green" style="margin:0 auto 14px;">📚</div>
+        <h3 style="text-align:center;">外教经验丰富</h3>
+        <p style="font-size:0.85rem;color:#4A5568;">菲教长期深耕线上一对一英语教学，熟悉各年龄段学员特点和方法。畅言ABC精选5年以上经验的外教，懂教学更懂引导。</p>
+      </div>
+      <div class="v-card">
+        <div class="v-card-icon yellow" style="margin:0 auto 14px;">💖</div>
+        <h3 style="text-align:center;">耐心包容，教学态度温和</h3>
+        <p style="font-size:0.85rem;color:#4A5568;">菲律宾外教性格温和、富有耐心，善于鼓励式教学。对内向、不敢开口的学习者，给予更多包容和引导，帮助建立开口信心。</p>
+      </div>
+      <div class="v-card">
+        <div class="v-card-icon blue" style="margin:0 auto 14px;">🤝</div>
+        <h3 style="text-align:center;">无文化隔阂，沟通更轻松</h3>
+        <p style="font-size:0.85rem;color:#4A5568;">菲律宾文化价值观贴近亚洲，外教更了解中国学生的思维方式和学习习惯，沟通自然顺畅，减少跨文化理解障碍。</p>
+      </div>
+      <div class="v-card">
+        <div class="v-card-icon orange" style="margin:0 auto 14px;">🗣️</div>
+        <h3 style="text-align:center;">标准美音，清晰易懂</h3>
+        <p style="font-size:0.85rem;color:#4A5568;">菲律宾外教发音标准美式英语，语速适中、口齿清晰。没有浓重的欧美俚语和方言腔，对学习者来说更容易听懂和模仿。</p>
       </div>
     </div>
   </div>
@@ -48,25 +62,25 @@ description: >-
       <div class="v-card">
         <div class="v-card-icon blue">{% include svg/icon-kids.svg %}</div>
         <h3>适合儿童</h3>
-        <ul>
-          <li>英语启蒙</li>
-          <li>自然拼读</li>
-          <li>绘本伴读</li>
-          <li>阅读理解</li>
-          <li>口语表达</li>
-          <li>KET/PET 口语基础</li>
+        <ul style="display:grid;grid-template-columns:1fr 1fr;gap:6px 8px;padding:0;list-style:none;">
+          <li style="padding:8px 10px;background:#F7FAFC;border-radius:6px;border:1px solid #EDF2F7;font-size:0.85rem;color:#4A5568;text-align:center;">英语启蒙</li>
+          <li style="padding:8px 10px;background:#F7FAFC;border-radius:6px;border:1px solid #EDF2F7;font-size:0.85rem;color:#4A5568;text-align:center;">自然拼读</li>
+          <li style="padding:8px 10px;background:#F7FAFC;border-radius:6px;border:1px solid #EDF2F7;font-size:0.85rem;color:#4A5568;text-align:center;">绘本伴读</li>
+          <li style="padding:8px 10px;background:#F7FAFC;border-radius:6px;border:1px solid #EDF2F7;font-size:0.85rem;color:#4A5568;text-align:center;">阅读理解</li>
+          <li style="padding:8px 10px;background:#F7FAFC;border-radius:6px;border:1px solid #EDF2F7;font-size:0.85rem;color:#4A5568;text-align:center;">口语表达</li>
+          <li style="padding:8px 10px;background:#F7FAFC;border-radius:6px;border:1px solid #EDF2F7;font-size:0.85rem;color:#4A5568;text-align:center;">KET/PET 口语基础</li>
         </ul>
       </div>
       <div class="v-card">
         <div class="v-card-icon orange">{% include svg/icon-adult.svg %}</div>
         <h3>适合成人</h3>
-        <ul>
-          <li>零基础英语</li>
-          <li>日常口语</li>
-          <li>旅游英语</li>
-          <li>商务英语</li>
-          <li>雅思口语</li>
-          <li>听力与口语强化</li>
+        <ul style="display:grid;grid-template-columns:1fr 1fr;gap:6px 8px;padding:0;list-style:none;">
+          <li style="padding:8px 10px;background:#F7FAFC;border-radius:6px;border:1px solid #EDF2F7;font-size:0.85rem;color:#4A5568;text-align:center;">零基础英语</li>
+          <li style="padding:8px 10px;background:#F7FAFC;border-radius:6px;border:1px solid #EDF2F7;font-size:0.85rem;color:#4A5568;text-align:center;">日常口语</li>
+          <li style="padding:8px 10px;background:#F7FAFC;border-radius:6px;border:1px solid #EDF2F7;font-size:0.85rem;color:#4A5568;text-align:center;">旅游英语</li>
+          <li style="padding:8px 10px;background:#F7FAFC;border-radius:6px;border:1px solid #EDF2F7;font-size:0.85rem;color:#4A5568;text-align:center;">商务英语</li>
+          <li style="padding:8px 10px;background:#F7FAFC;border-radius:6px;border:1px solid #EDF2F7;font-size:0.85rem;color:#4A5568;text-align:center;">雅思口语</li>
+          <li style="padding:8px 10px;background:#F7FAFC;border-radius:6px;border:1px solid #EDF2F7;font-size:0.85rem;color:#4A5568;text-align:center;">听力与口语强化</li>
         </ul>
       </div>
     </div>
@@ -96,19 +110,50 @@ description: >-
   <div class="v-section-inner">
     <h2 class="v-section-title">畅言ABC 如何筛选外教</h2>
     <p style="color:#718096;margin-bottom:16px;">畅言ABC 对外教有明确要求：</p>
-    <ul class="v-feature-grid" style="text-align:left;">
-      <li class="v-feature-item"><div class="v-feature-icon green">{% include svg/icon-certificate.svg %}</div><div class="v-feature-text"><strong>学历要求</strong>100% 本科及以上学历</div></li>
-      <li class="v-feature-item"><div class="v-feature-icon blue">📜</div><div class="v-feature-text"><strong>持证要求</strong>100% 持 TESOL / TEFL 英语教学证书</div></li>
-      <li class="v-feature-item"><div class="v-feature-icon orange">📋</div><div class="v-feature-text"><strong>教学经验</strong>具备英语教学经验</div></li>
-      <li class="v-feature-item"><div class="v-feature-icon blue">💻</div><div class="v-feature-text"><strong>教学方式</strong>熟悉线上一对一教学</div></li>
-      <li class="v-feature-item"><div class="v-feature-icon yellow">🎯</div><div class="v-feature-text"><strong>目标导向</strong>能根据学习者目标调整课堂内容</div></li>
+    <ul class="v-standard-grid" style="text-align:left;">
+      <li class="v-standard-grid-item">
+        <div style="font-weight:700;color:#1A202C;margin-bottom:4px;font-size:0.93rem;">🎓 学历及专业要求</div>
+        <div style="font-size:0.82rem;color:#718096;line-height:1.5;">100% 本科及以上学历，英语教育相关专业</div>
+      </li>
+      <li class="v-standard-grid-item">
+        <div style="font-weight:700;color:#1A202C;margin-bottom:4px;font-size:0.93rem;">📜 教学证书要求</div>
+        <div style="font-size:0.82rem;color:#718096;line-height:1.5;">100% 持 TESOL / TEFL 英语教学证书</div>
+      </li>
+      <li class="v-standard-grid-item">
+        <div style="font-weight:700;color:#1A202C;margin-bottom:4px;font-size:0.93rem;">📋 教学经验丰富</div>
+        <div style="font-size:0.82rem;color:#718096;line-height:1.5;">具备5年+英语教学经验，熟悉线上一对一教学</div>
+      </li>
+      <li class="v-standard-grid-item">
+        <div style="font-weight:700;color:#1A202C;margin-bottom:4px;font-size:0.93rem;">💪 教学能力强</div>
+        <div style="font-size:0.82rem;color:#718096;line-height:1.5;">擅长纠音、语法纠错，针对性提升口语表达与流利度</div>
+      </li>
+      <li class="v-standard-grid-item">
+        <div style="font-weight:700;color:#1A202C;margin-bottom:4px;font-size:0.93rem;">🎯 课堂把控能力强</div>
+        <div style="font-size:0.82rem;color:#718096;line-height:1.5;">节奏把控合理，根据学生水平实时调整难度，适配一对一教学场景</div>
+      </li>
+      <li class="v-standard-grid-item">
+        <div style="font-weight:700;color:#1A202C;margin-bottom:4px;font-size:0.93rem;">🗣️ 引导互动能力强</div>
+        <div style="font-size:0.82rem;color:#718096;line-height:1.5;">主动提问、启发式引导，鼓励学生多开口输出，避免单向灌输</div>
+      </li>
+      <li class="v-standard-grid-item">
+        <div style="font-weight:700;color:#1A202C;margin-bottom:4px;font-size:0.93rem;">🔍 学情关注能力强</div>
+        <div style="font-size:0.82rem;color:#718096;line-height:1.5;">善于观察学生薄弱点，针对性拓展词汇句型，做好学习反馈</div>
+      </li>
+      <li class="v-standard-grid-item">
+        <div style="font-weight:700;color:#1A202C;margin-bottom:4px;font-size:0.93rem;">💬 沟通适配能力强</div>
+        <div style="font-size:0.82rem;color:#718096;line-height:1.5;">贴合中式学习习惯，通俗易懂教学，不使用晦涩俚语，降低开口难度</div>
+      </li>
+      <li class="v-standard-grid-item">
+        <div style="font-weight:700;color:#1A202C;margin-bottom:4px;font-size:0.93rem;">💖 耐心引导与正向激励</div>
+        <div style="font-size:0.82rem;color:#718096;line-height:1.5;">性格温和有耐心，善于鼓励学生开口，包容表达失误，建立表达自信</div>
+      </li>
     </ul>
   </div>
 </section>
 
 <section class="v-section v-section-alt v-section-center">
   <div class="v-section-inner">
-    <h2 class="v-section-title">优势不是抽象说出来的，也要看具体老师</h2>
+    <h2 class="v-section-title">严选优质外教，师资眼见为实</h2>
     <p class="v-section-subtitle">畅言ABC 的外教 100% 本科及以上学历，100% 持 TESOL / TEFL 英语教学证书。不同老师擅长的方向不同，包括儿童英语启蒙、自然拼读、绘本伴读、日常口语、旅游英语、商务英语、雅思口语等。你可以先了解我们的外教团队，再根据自己的学习目标预约试听。</p>
     <a href="/teacher-team/" class="v-btn v-btn-outline">查看外教团队</a>
   </div>
