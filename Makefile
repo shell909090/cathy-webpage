@@ -1,4 +1,6 @@
-JEKYLL_BIN := $(HOME)/.gem/ruby/3.3.0/bin/jekyll
+export PATH := $(HOME)/.gem/ruby/3.3.0/bin:$(PATH)
+
+JEKYLL_BIN := bundle exec jekyll
 HOST      := 127.0.0.1
 PORT      := 4000
 
