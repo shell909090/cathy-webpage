@@ -16,7 +16,7 @@ serve:
 
 ## 编译静态站点（生产配置，baseurl="/"，输出到 _site/）
 build:
-	$(JEKYLL_BIN) build
+	$(JEKYLL_BIN) build --config _config.yml,_config_aliyun.yml
 	(cd _site && zip -r ../site.zip . -x site.zip)
 
 ## 停止 jekyll 进程
