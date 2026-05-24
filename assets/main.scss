@@ -168,6 +168,11 @@ li { margin-bottom: 0.3em; }
   background: #FFF5F0;
   text-decoration: none;
 }
+.page-link.active {
+  color: #FF6B35;
+  background: #FFF5F0;
+  font-weight: 700;
+}
 
 @media (max-width: 767px) {
   .menu-icon {

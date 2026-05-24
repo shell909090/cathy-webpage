@@ -24,3 +24,16 @@
     </nav>
   </div>
 </header>
+
+<script>
+(function() {
+  var links = document.querySelectorAll('.site-nav .page-link');
+  var path = window.location.pathname.replace(/\/$/, '') || '/';
+  links.forEach(function(link) {
+    var href = link.getAttribute('href').replace(/\/$/, '') || '/';
+    if (path === href || (href !== '/' && path.indexOf(href) === 0)) {
+      link.classList.add('active');
+    }
+  });
+})();
+</script>
