@@ -101,10 +101,25 @@ description: >-
           <tr><td>学习目标</td><td>更适合长期听说能力建设</td><td>可用于高阶表达或特定背景需求</td></tr>
         </tbody>
       </table>
+      </div>
     </div>
-    <blockquote style="margin-top:20px;">对于大多数希望提升英语听力和口语的学习者来说，高频、持续、稳定的训练，比单纯追求外教标签更重要。</blockquote>
   </div>
 </section>
+
+<script>
+(function() {
+  var faqItems = document.querySelectorAll('.v-faq-accordion .v-faq-item');
+  faqItems.forEach(function(item) {
+    item.classList.add('open');
+    var qEl = item.querySelector('.v-faq-q');
+    if (qEl) {
+      qEl.addEventListener('click', function(e) {
+        item.classList.toggle('open');
+      });
+    }
+  });
+})();
+</script>
 
 <section class="v-section v-section-cool">
   <div class="v-section-inner">
@@ -159,7 +174,7 @@ description: >-
   </div>
 </section>
 
-<section class="v-section v-section-white">
+<section class="v-section v-section-white v-faq-accordion">
   <div class="v-section-inner">
     <h2 class="v-section-title">常见问题</h2>
     <div class="v-faq-item">
@@ -192,8 +207,23 @@ description: >-
       <p>告诉我们学习者年龄、基础和目标，我们帮你匹配合适的外教与课程方向。</p>
       <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px;">
         <a href="https://work.weixin.qq.com/ca/cawcde0fd0ea8a9561" class="v-btn">预约试听</a>
-        <a href="/teacher-team/" class="v-btn v-btn-outline">查看外教团队</a>
+         <a href="/teacher-team/" class="v-btn v-btn-outline">查看外教团队</a>
       </div>
     </div>
   </div>
 </section>
+
+<script>
+(function() {
+  var faqItems = document.querySelectorAll('.v-faq-accordion .v-faq-item');
+  faqItems.forEach(function(item) {
+    item.classList.add('open');
+    var qEl = item.querySelector('.v-faq-q');
+    if (qEl) {
+      qEl.addEventListener('click', function(e) {
+        item.classList.toggle('open');
+      });
+    }
+  });
+})();
+</script>

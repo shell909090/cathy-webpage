@@ -25,13 +25,15 @@ description: >-
     <div class="v-stats-row" style="margin:20px 0;">
       <div class="v-stat"><div class="v-stat-number">100%</div><div class="v-stat-label">本科及以上学历</div></div>
       <div class="v-stat"><div class="v-stat-number">100%</div><div class="v-stat-label">TESOL / TEFL 持证</div></div>
-      <div class="v-stat"><div class="v-stat-number">严选</div><div class="v-stat-label">具备教学经验</div></div>
+      <div class="v-stat"><div class="v-stat-number">严选</div><div class="v-stat-label">5年+经验外教</div></div>
     </div>
     <ul class="v-feature-grid">
       <li class="v-feature-item"><div class="v-feature-icon green">{% include svg/icon-certificate.svg %}</div><div class="v-feature-text"><strong>学历与证书</strong>100% 本科及以上学历，100% 持 TESOL / TEFL 英语教学证书</div></li>
-      <li class="v-feature-item"><div class="v-feature-icon blue">📋</div><div class="v-feature-text"><strong>教学经验</strong>具备英语教学经验，熟悉线上一对一教学</div></li>
+      <li class="v-feature-item"><div class="v-feature-icon blue">📋</div><div class="v-feature-text"><strong>教学经验</strong>具备5年+英语教学经验，熟悉线上一对一教学。</div></li>
       <li class="v-feature-item"><div class="v-feature-icon orange">🎯</div><div class="v-feature-text"><strong>因材施教</strong>能根据学生水平调整课堂节奏，能围绕听力、口语和表达目标训练</div></li>
-      <li class="v-feature-item"><div class="v-feature-icon yellow">💬</div><div class="v-feature-text"><strong>课后沟通</strong>能进行课后沟通和学习反馈</div></li>
+      <li class="v-feature-item"><div class="v-feature-icon yellow">💬</div><div class="v-feature-text"><strong>课后沟通</strong>能进行课后沟通和学习反馈，及时解答学生课后问题。</div></li>
+      <li class="v-feature-item"><div class="v-feature-icon green">💖</div><div class="v-feature-text"><strong>耐心包容</strong>有耐心，善于鼓励和引导内向、不敢开口的学员。</div></li>
+      <li class="v-feature-item"><div class="v-feature-icon blue">💪</div><div class="v-feature-text"><strong>教学能力强</strong>擅长纠音、语法纠错，针对性提升口语表达与流利度。</div></li>
     </ul>
 
   </div>

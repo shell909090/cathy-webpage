@@ -37,7 +37,7 @@ description: >-
       <li>熟悉线上一对一教学</li>
       <li>能根据学习者基础和目标调整课堂内容</li>
     </ul>
-    <div class="v-info-box" style="margin-top:20px;">【待补充信息】客户可补充公司主体、老师筛选流程、证书展示方式和老师授权说明。</div>
+
   </div>
 </section>
 
@@ -45,6 +45,11 @@ description: >-
   <div class="v-section-inner">
     <h2 class="v-section-title" style="text-align:center;">我们的服务方式</h2>
     <div class="v-card-grid" style="margin-top:20px;">
+      <div class="v-card v-section-center">
+        <div class="v-card-icon" style="margin:0 auto 12px;background:#e0f7fa;">🎧</div>
+        <h3>免费试听25分钟</h3>
+        <p>试听课的外教，可以作为后续正式上课的外教固定下来。</p>
+      </div>
       <div class="v-card v-section-center">
         <div class="v-card-icon blue" style="margin:0 auto 12px;">{% include svg/icon-one-on-one.svg %}</div>
         <h3>线上一对一</h3>
