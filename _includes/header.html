@@ -31,7 +31,7 @@
   var path = window.location.pathname.replace(/\/$/, '') || '/';
   links.forEach(function(link) {
     var href = link.getAttribute('href').replace(/\/$/, '') || '/';
-    if (path === href || (href !== '/' && path.indexOf(href) === 0)) {
+    if (path === href) {
       link.classList.add('active');
     }
   });
